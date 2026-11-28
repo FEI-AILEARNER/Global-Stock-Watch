@@ -11,7 +11,7 @@
   },
   "strikeNote": "加密寒冬<$100；11/20收$101.97，只差2%。出手前先回答：是否相信订阅与服务收入（占净营收约49%）能穿越寒冬",
   "events": "高管减持窗口（11/16起、12/7起、1/4起）／2月 Q4财报",
-  "contentUpdatedOn": "2026-11-22",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
     "value": 107.04,
     "asOf": "2026-11-27",
@@ -22,17 +22,33 @@
   "priceChanges": [],
   "keyItems": [
     {
+      "date": "2026-11-25",
+      "title": "比特币盘中跌到$57,500后收复$60,000；11月现货比特币ETF净流出$47.1亿创单月纪录",
+      "summary": "CoinDesk：11/25比特币盘中低见$57,500，午后回到$60,000上方；本周-4%，有望连续第八周下跌，11月累计-24%，为2022年6月以来最差月份。美国现货比特币ETF 11月截至11/23净流出$47.1亿，为单月最大流出纪录。Galaxy研究主管撤回“熊市已在6月结束”的判断，关注6月低点（日收盘$58,525）。",
+      "url": "https://www.coindesk.com/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower",
+      "sourceType": "media",
+      "source": "CoinDesk"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "阿姆斯特朗：公司本季度在回购COIN（授权内，未给金额）",
+      "summary": "Stocktwits转述CEO的X帖：Coinbase本季度在回购，资金“在已披露的授权内”。据公司文件，$40亿计划9/30剩约$20亿；Q3只回购约$530万，前九个月约$11.9亿（多数在Q1）。Q4实际回购金额要等10-K，本轮未核对。（日期取Stocktwits报道时间11/25美东凌晨1:01，X帖的确切时间本轮未核对。）",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-anthropic-ip-os-shut-out-retail-investors-says-coinbase-ceo-brian-armstrong-resumes-buying-back-coin-shares/cNbHdA0R9lS",
+      "sourceType": "media",
+      "source": "Stocktwits（转述阿姆斯特朗X帖和公司文件）"
+    },
+    {
       "date": "2026-11-20",
       "title": "比特币跌破$60,000，COIN单日-6.3%收$101.97",
-      "summary": "路透收盘稿：比特币跌破$6万后，Coinbase、Strategy、Robinhood当天跌6.3%至9.6%。COIN自10/30的$143.5以来累计-29%，距“加密寒冬<$100”的击球价只差2%。",
+      "summary": "路透收盘稿：比特币跌破$6万后，Coinbase、Strategy、Robinhood当天跌6.3%至9.6%（文中只给三家合并区间）。$101.97是COIN过去365天最低收盘（Trefis），距“加密寒冬<$100”的击球价只差2%。",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html",
       "sourceType": "media",
       "source": "路透（Yahoo Finance 转载）"
     },
     {
       "date": "2026-10-30",
-      "title": "CEO、一名董事和总裁的10b5-1减持计划：合计约1,359万股，CEO的窗口11/16开启",
-      "summary": "CoinGape据公司10-Q第五项的整理，已与10-Q原文核对：CEO Armstrong最多817万股（行使已归属期权所得），预计窗口2026/11/16至2027/10/22；董事Ehrsam最多387万股（由其信托持有的B类股转换而来），窗口2026/12/7至2027/6/7；总裁兼COO Choi最多156万股，窗口2027/1/4至2027/12/31。每份计划都设有卖出价门槛，价格没有披露，是否触发未知。按10/29收盘价$160.59计约$22亿（CoinGape的算法）。",
+      "title": "CEO、一名董事和总裁的10b5-1减持计划：合计约1,359万股；董事Ehrsam的窗口12/7开启",
+      "summary": "CoinGape据公司10-Q（已与10-Q原文核对过）：CEO Armstrong最多817万股，窗口2026/11/16至2027/10/22；董事Ehrsam最多387万股（9/4采纳，由信托持有的B类股转换），窗口2026/12/7至2027/6/7；总裁兼COO Choi最多156万股，窗口2027/1/4至2027/12/31。每份计划设有未披露的卖出价门槛，是否触发未知。",
       "url": "https://coingape.com/coinbase-executives-file-plans-to-sell-up-to-13-6-million-coin-shares-worth-2-2b/",
       "sourceType": "media",
       "source": "CoinGape（据公司 10-Q）"
@@ -40,7 +56,7 @@
     {
       "date": "2026-10-29",
       "title": "Q3财报：净利$7.19亿，但调整后净利只有$7,800万；订阅与服务占净营收49%",
-      "summary": "公司新闻稿：净利$7.19亿，调整后净利$7,800万，调整后EBITDA $3.33亿（环比+60%，连续第15个季度为正）。Coinbase产品内的USDC平均余额创纪录的$220亿（同比+49%）；预测市场年化营收超过$2亿；订阅与服务占净营收49%。净利和调整后净利相差约$6.4亿（算术），新闻稿读到的部分没有拆开说明来源；10-Q显示作为投资持有的加密资产公允价值$22.25亿，币价下跌会直接进利润表。",
+      "summary": "公司新闻稿：净利$7.187亿，调整后净利$7,770万，调整后EBITDA $3.329亿。Coinbase产品内USDC平均余额创纪录$220亿（同比+49%）；预测市场年化营收超过$2亿；订阅与服务占净营收49%。新闻稿没有Q4展望，也没有提回购。",
       "url": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/default.aspx",
       "sourceType": "official",
       "source": "Coinbase 投资者关系：财报新闻稿"
@@ -64,6 +80,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-25",
+      "title": "阿姆斯特朗在X上说公司本季度在回购COIN，“在已披露的授权额度内”",
+      "summary": "Stocktwits报道：CEO阿姆斯特朗在X发帖称Coinbase本季度一直在回购自家股票，资金在已披露的授权范围内，没有给金额。报道引用公司文件：$40亿回购计划截至9/30剩约$20亿；Q3只回购约3.8万股（$530万），Q2为81.4万股（$1.213亿），前九个月合计约710万股、约$11.9亿。同一组帖子里他评论了2026年三宗最大IPO（SPCX、ANT、SKHY）。帖子本身和Q4回购金额本轮没有在公司文件里核对。（日期取Stocktwits报道时间11/25美东凌晨1:01，X帖的确切时间本轮未核对。）",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-anthropic-ip-os-shut-out-retail-investors-says-coinbase-ceo-brian-armstrong-resumes-buying-back-coin-shares/cNbHdA0R9lS"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "比特币盘中跌到$57,500后收复$60,000；11月现货比特币ETF净流出$47.1亿创单月纪录",
+      "summary": "CoinDesk实时报道：11/25比特币美东上午9:40触及$57,500（24小时-4%以上），下午2:24回到$60,000上方；本周跌4%，有望连续第八周下跌，11月累计-24%，为2022年6月以来最差月份。美国现货比特币ETF 11月截至周一净流出$47.1亿，为有记录以来最大单月流出。Galaxy的Alex Thorn撤回了“熊市已在6月结束”的判断，盯着6月低点（日收盘$58,525）。",
+      "url": "https://www.coindesk.com/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "COIN 11/23涨6.7%至$102.35，11/24再跌5.9%，当天无公司新闻",
+      "summary": "Trefis：11/20收$101.97为过去365天最低收盘；11/23涨6.7%至$102.35，11/24跌5.9%（纳指-1.5%），当天没有财报或SEC文件。过去一个月-35.9%，比一年前-57.4%。仅作股价记录，不是实质事件。",
+      "url": "https://trefis.com/stock/coin/articles/629018/what-sent-coinbase-stock-lower/2026-11-25"
+    },
     {
       "date": "2026-10-30",
       "title": "Q3营收-34%，股价-10.6%",

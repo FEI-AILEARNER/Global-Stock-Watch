@@ -30,7 +30,7 @@ export function parseYahooHistory(body: unknown): HistoryPoint[] | null {
   stamps.forEach((ts, i) => {
     const close = closes[i];
     if (typeof ts !== 'number' || typeof close !== 'number' || !Number.isFinite(close) || close <= 0) return;
-    byDate.set(new Date((ts + offset) * 1000).toISOString().slice(0, 10), close);
+    byDate.set(new Date((ts + offset) * 1000).toISOString().slice(0, 10), Math.round(close * 10000) / 10000);
   });
   const points = [...byDate].map(([date, close]) => ({ date, close })).sort((a, b) => a.date.localeCompare(b.date));
   return points.length >= 2 ? points : null;
