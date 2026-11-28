@@ -10,8 +10,8 @@
     "group": "watch"
   },
   "strikeNote": "$340；11/20收$304.41已低于击球价约10%。12/9财报前不抢，财报确认FY2027 AI营收指引和两家大客户的付款能力后再分批",
-  "events": "★12/9 盘后：Q4与FY2026财报",
-  "contentUpdatedOn": "2026-11-21",
+  "events": "★12/9（周三）盘后：Q4与FY2026财报，美东17:00电话会（公司11/9公告，11/28重新核对）",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
     "value": 312.34,
     "asOf": "2026-11-27",
@@ -22,9 +22,17 @@
   "priceChanges": [],
   "keyItems": [
     {
+      "date": "2026-11-25",
+      "title": "媒体：连跌三天、盘中触及52周新低$278；郭明錤称谷歌削减2027年TPU 8i约100万颗",
+      "summary": "Investing.com 11/25 早盘稿：博通早盘跌4.6%至$287.11、盘中低至$278（52周新低），比52周高点$495低逾42%。文章把下跌归因于新关税、10月PCE高于预期等宏观因素，以及分析师郭明錤11/20称谷歌把2027年计划出货的博通设计TPU 8i削减约100万颗（约20%）。郭明錤原文、谷歌和博通的回应本轮都没有打开或找到；关税一说也只出自这篇报道。",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5051106",
+      "sourceType": "media",
+      "source": "Investing.com"
+    },
+    {
       "date": "2026-11-13",
       "title": "Redburn下调至中性，目标价$595→$398；当日-7%",
-      "summary": "TIKR转述：理由是AI增长押在Anthropic和OpenAI两家身上，而这两家要先证明对开源模型的持续领先并尽快做到自筹资金，“不太可能很快发生”。同文列出的敞口：管理层预期AI芯片营收FY2027约$1,150亿、FY2028约$2,300亿；博通为Anthropic的租约提供最高约$290亿担保、可能向其放贷最高$420亿，是Anthropic修订版S-1里最大的算力交易对手（$1,610亿）。下调前前瞻市盈率约21倍（五年均值24倍）。",
+      "summary": "TIKR转述：理由是AI增长押在Anthropic和OpenAI两家身上，而这两家要先证明对开源模型的持续领先并尽快做到自筹资金，“不太可能很快发生”。同文列出的敞口：管理层预期AI芯片营收FY2027约$1,150亿、FY2028约$2,300亿；博通为Anthropic的租约提供最高约$290亿担保、可能向其放贷最高$420亿，是Anthropic修订版S-1里最大的算力交易对手（$1,610亿）。下调前前瞻市盈率约21倍（五年均值24倍）。披露：Anthropic是我的开发方。",
       "url": "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly",
       "sourceType": "media",
       "source": "TIKR（转述 Rothschild & Co Redburn）"
@@ -63,6 +71,19 @@
       "text": "★新增：$479、市值$2.27万亿、93倍P/E——不便宜。营收+32.3%，定制AI ASIC＋网络芯片＋VMware软件底盘，是超大厂去英伟达化的直接受益方。〔披露：AVGO的AI XPV平台（与黑石、阿波罗合建20GW算力）明确列Anthropic为客户〕"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-11-25",
+      "title": "媒体：连跌三天、盘中触及52周新低$278；郭明錤称谷歌削减2027年TPU 8i约100万颗",
+      "summary": "Investing.com 11/25 早盘稿：博通早盘跌4.6%至$287.11、盘中低至$278（52周新低），比52周高点$495低逾42%。文章把下跌归因于新关税、10月PCE高于预期等宏观因素，以及分析师郭明錤11/20称谷歌把2027年计划出货的博通设计TPU 8i削减约100万颗（约20%）。郭明錤原文、谷歌和博通的回应本轮都没有打开或找到；关税一说也只出自这篇报道。",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5051106"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "媒体：郭明錤称Anthropic 2028-29年约需1,400万颗TPU，主要是博通设计的8i",
+      "summary": "智通财经转述郭明錤（Webull 转载，英文机翻名 Guo Mingyi）：谷歌TPU出货预计2027年800-900万颗、2028年1,400-1,500万、2029年1,600-1,800万；OpenAI约1,200万颗（主要是联发科设计的8t），Anthropic约1,400万颗（主要是博通设计的8i，租用和买断并用）。他还称联发科份额将从2027年45-50%升到2029年55-60%，博通非TPU的XPU和AI网络营收最早2027年超过TPU。早于本轮时间窗，供和11/20的削减说法对照。披露：Anthropic是我的开发方。",
+      "url": "https://www.webull.com/news/15931193377604608"
+    }
+  ],
   "exitLogicNote": "自由现金流占营收46%的现金流机器，退出看估值极端和逻辑破裂（两家大客户的自筹资金能力），不是周期顶或单一里程碑。"
 }
