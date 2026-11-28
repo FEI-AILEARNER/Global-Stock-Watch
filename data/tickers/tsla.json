@@ -10,17 +10,41 @@
     "group": "wait"
   },
   "strikeNote": "$230-260；<$200击球。11/20收$345.82，仍比$260高约33%",
-  "events": "特别委员会对与SpaceX合并的结论（公司未给时间）／1月初 Q4交付量／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "12/3 年度股东大会（投票截止12/2）／特别委员会对与SpaceX合并的结论（媒体称目标年底签约，公司未给时间）／1月初 Q4交付量／1月下旬 Q4财报",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 345.82,
-    "asOf": "2026-11-20",
+    "value": 400,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $345.82（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $400（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-11-24",
+      "title": "英国《金融时报》：特斯拉与SpaceX以年底为目标谈全股票合并，但知情人称协议还不近",
+      "summary": "Electrek转述FT：双方朝12/31前签约推进（新一届国会1/3就职），合并后约$3.5万亿，但知情人士说协议“并不接近”。FT称特斯拉特别委员会由Robyn Denholm（主席）、Kathleen Wilson-Thompson、Jack Hartung组成，顾问Evercore；SpaceX一方为Roelof Botha和Randy Glein。任何协议需另开特别股东大会、获得全部流通股过半数赞成；马斯克约持特斯拉20%投票权，报道未见其股份会被排除。均为媒体转述匿名消息，两家公司没有发布公告。",
+      "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+      "sourceType": "media",
+      "source": "Electrek（转述《金融时报》）"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "特斯拉致股东信（DEFA14A）：年度股东大会12/3召开，投票截止12/2晚11:59（美东）",
+      "summary": "公司补充代理材料：请股东投票支持连任三名一类董事（马斯克、Denholm、JB Straubel）及全部议案。正式委托书列出三项议案：选举董事、高管薪酬咨询投票、续聘普华永道；会议12/3下午3点（美中部时间），线上为主、得州超级工厂可少量现场参加，记录日10/13。两份文件都没有提到SpaceX合并或特别委员会。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000110465926131169/tm267596d17_defa14a.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（DEFA14A，补充代理材料）"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "彭博：特斯拉与SpaceX合并最快12月宣布，谈判焦点在价格和控制权",
+      "summary": "Electrek转述彭博：谈判在推进，最快12月宣布，也可能到2027年初；分拆特斯拉中国业务是主要障碍之一。两家公司均未置评；目前唯一来自公司方面的说法是马斯克10/20确认双方董事会各设特别委员会。",
+      "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+      "sourceType": "media",
+      "source": "Electrek（转述彭博）"
+    },
     {
       "date": "2026-11-06",
       "title": "马斯克：Cybertruck将在2027年年中前后停产，为Cybercab腾产能",
@@ -63,6 +87,25 @@
       "text": "依据：常规业务分部估值仅$91-145/股，$260已含可观robotaxi期权。经营利润率塌至1.4%（低于传统车企）、FCF转负、资本开支+142%。空头仅3%＝真实持有人在卖"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-11-24",
+      "title": "英国《金融时报》：特斯拉与SpaceX以年底为目标谈全股票合并，但知情人称协议还不近",
+      "summary": "Electrek转述FT：双方朝12/31前签约推进（新一届国会1/3就职），合并后约$3.5万亿，但知情人士说协议“并不接近”。FT称特斯拉特别委员会由Robyn Denholm（主席）、Kathleen Wilson-Thompson、Jack Hartung组成，顾问Evercore；SpaceX一方为Roelof Botha和Randy Glein。任何协议需另开特别股东大会、获得全部流通股过半数赞成；马斯克约持特斯拉20%投票权，报道未见其股份会被排除。均为媒体转述匿名消息，两家公司没有发布公告。",
+      "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "特斯拉致股东信（DEFA14A）：年度股东大会12/3召开，投票截止12/2晚11:59（美东）",
+      "summary": "公司补充代理材料：请股东投票支持连任三名一类董事（马斯克、Denholm、JB Straubel）及全部议案。正式委托书列出三项议案：选举董事、高管薪酬咨询投票、续聘普华永道；会议12/3下午3点（美中部时间），线上为主、得州超级工厂可少量现场参加，记录日10/13。两份文件都没有提到SpaceX合并或特别委员会。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000110465926131169/tm267596d17_defa14a.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "彭博：特斯拉与SpaceX合并最快12月宣布，谈判焦点在价格和控制权",
+      "summary": "Electrek转述彭博：谈判在推进，最快12月宣布，也可能到2027年初；分拆特斯拉中国业务是主要障碍之一。两家公司均未置评；目前唯一来自公司方面的说法是马斯克10/20确认双方董事会各设特别委员会。",
+      "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+    }
+  ],
   "exitLogicNote": "拿不准，留“其他”：汽车业务是周期，估值的大头是robotaxi和机器人的期权；与SpaceX合并若成，框架要整体重做。"
 }

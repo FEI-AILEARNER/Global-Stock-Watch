@@ -10,17 +10,25 @@
     "group": "wait"
   },
   "strikeNote": "$350-450正常化（中周期EPS $25-35×12-15倍）；11/20收$594.51，仍高约32%",
-  "events": "★12月 FQ1财报（公司尚未公告具体日期，本轮未检索到）",
-  "contentUpdatedOn": "2026-11-21",
+  "events": "★12/17（周四）盘后 FQ1财报，电话会美东16:30（公司11/19公告）",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 594.51,
-    "asOf": "2026-11-20",
+    "value": 646.95,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $594.51（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $646.95（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-11-19",
+      "title": "公司公告：FQ1财报电话会定于12月17日（周四）山地时间下午2:30",
+      "summary": "美光11/19美东下午4:01经GlobeNewswire发布：2027财年第一季度财报电话会在2026年12月17日周四山地时间14:30（美东16:30）举行，在投资者关系网站直播，回放保留约一年。公告本身没有其他业务信息。",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7",
+      "sourceType": "official",
+      "source": "Micron 投资者关系新闻稿"
+    },
     {
       "date": "2026-11-17",
       "title": "11/16单日-7.6%收$719，公司当天没有任何公告",
@@ -28,14 +36,6 @@
       "url": "https://www.trefis.com/stock/mu/articles/625793/why-did-micron-stock-fall-nearly-8/2026-11-17",
       "sourceType": "media",
       "source": "Trefis"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "现货价回落而合约价仍涨：DDR5一周-2.1%，NAND晶圆一个月-14%",
-      "summary": "FourWeekMBA整理TrendForce数据：11/3至11/11，DDR5 16Gb现货均价-2.1%、DDR4 16Gb -3.5%；512Gb TLC晶圆10/5至11/2累计-14.2%。合约端，Q4 DRAM合约价预计环比涨约20%（Q2约80%、Q3约40%），涨幅逐季收窄。这正是11/19写的“现货先掉头、合约还在涨”的拐点前夜形态。",
-      "url": "https://fourweekmba.com/ai-has-memory-peaked-spot-prices-slip-as-micron-rallies-24/",
-      "sourceType": "media",
-      "source": "FourWeekMBA（整理 TrendForce 数据）"
     },
     {
       "date": "2026-09-30",
@@ -63,5 +63,12 @@
       "text": "依据：中周期EPS $25-35 × 12-15倍。★7/28-29 三重打击：①**中国CXMT上海IPO首日暴涨超500%登顶A股**——我此前列为顶部信号的「替代供给渗透」已确认；②苹果据报申请豁免以便向中国供应商采购内存（需求端在主动分散）；③英伟达$2,500亿OpenAI融资案引发供应链重估。股价已跌破$800，$803.95支撑失守，下一支撑$742。**周期股低P/E＝卖出信号——这条现在有了SKHY的实证**"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "date": "2026-11-19",
+      "title": "公司公告：FQ1财报电话会定于12月17日（周四）山地时间下午2:30",
+      "summary": "美光11/19美东下午4:01经GlobeNewswire发布：2027财年第一季度财报电话会在2026年12月17日周四山地时间14:30（美东16:30）举行，在投资者关系网站直播，回放保留约一年。公告本身没有其他业务信息。",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-report-fiscal-first-quarter-results-december-7"
+    }
+  ]
 }

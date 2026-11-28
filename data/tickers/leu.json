@@ -10,14 +10,14 @@
     "group": "avoid"
   },
   "strikeNote": "≤$85（约3.7倍2026营收指引中值的市销率）小仓位；且须先看到Piketon长期租约和HALEU资金来源",
-  "events": "12/31前：DOE是否签Piketon长期租约／2月 Q4财报／FY2027预算",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "12/7 投资者日（Piketon，美东9点直播）／12/31前：DOE是否签Piketon长期租约／2月 Q4财报／FY2027预算",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 81.43,
-    "asOf": "2026-11-20",
+    "value": 85.43,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $81.43（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $85.43（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [
     {
@@ -31,12 +31,28 @@
   ],
   "keyItems": [
     {
+      "date": "2026-11-24",
+      "title": "Centrus 宣布12月7日在 Piketon 举办投资者日",
+      "summary": "8-K 附件新闻稿：投资者日定于 2026-12-07（周一）在俄亥俄州 Piketon 的美国离心机工厂举行，美东时间上午9点起网络直播，CEO Amir Vexler、CFO Todd Tinelli 等出席，有建设伙伴和客户的座谈，以及与前能源部长 Dan Brouillette 的对谈。公告本身没有给出任何指引，也没有提 Piketon 租约或能源部协议。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026075756/centrusenergytohostinves.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（8-K 附件）：投资者日公告"
+    },
+    {
       "date": "2026-11-16",
       "title": "Oklo与Centrus签多年期HALEU供应合同并预付款，2029年起交付",
       "summary": "美国核学会报道：合同把6月的意向书变成正式协议，Oklo预付款用于支持俄亥俄州美国离心机工厂的新增浓缩产能，2029年开始交付。金额没有披露。这是商业客户出钱的第一个实例——对“政府不买单之后谁来出资”是正面信号，但规模未知。",
       "url": "https://www.ans.org/news/article-8581/oklo-roundup-groves1-plans-centrus-contract-aurora-concrete/",
       "sourceType": "media",
       "source": "美国核学会 Nuclear Newswire"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "前通用动力电船公司总裁 Kevin Graney 加入董事会",
+      "summary": "公司经 PR Newswire 发布：Graney 在通用动力工作近30年，2019-2024年任电船公司（Electric Boat）总裁，负责哥伦比亚级、弗吉尼亚级潜艇的扩产；早年是海军核潜艇军官。董事长称其扩大生产的经验对离心机制造计划有用。早于11/21，属于补记。",
+      "url": "https://finviz.com/news/420656/centrus-energy-appoints-kevin-graney-to-board-of-directors",
+      "sourceType": "official",
+      "source": "Centrus 公司稿（PR Newswire，经 Finviz 转载）"
     },
     {
       "date": "2026-11-04",
@@ -78,6 +94,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-24",
+      "title": "Centrus 宣布12月7日在 Piketon 举办投资者日",
+      "summary": "8-K 附件新闻稿：投资者日定于 2026-12-07（周一）在俄亥俄州 Piketon 的美国离心机工厂举行，美东时间上午9点起网络直播，CEO Amir Vexler、CFO Todd Tinelli 等出席，有建设伙伴和客户的座谈，以及与前能源部长 Dan Brouillette 的对谈。公告本身没有给出任何指引，也没有提 Piketon 租约或能源部协议。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001065059/000162828026075756/centrusenergytohostinves.htm"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "前通用动力电船公司总裁 Kevin Graney 加入董事会",
+      "summary": "公司经 PR Newswire 发布：Graney 在通用动力工作近30年，2019-2024年任电船公司（Electric Boat）总裁，负责哥伦比亚级、弗吉尼亚级潜艇的扩产；早年是海军核潜艇军官。董事长称其扩大生产的经验对离心机制造计划有用。早于11/21，属于补记。",
+      "url": "https://finviz.com/news/420656/centrus-energy-appoints-kevin-graney-to-board-of-directors"
+    },
     {
       "date": "2026-11-04",
       "title": "Q3转亏，HALEU政府资金存疑",

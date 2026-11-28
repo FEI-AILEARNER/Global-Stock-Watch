@@ -32,7 +32,18 @@ type Sort = 'sheet' | 'distance';
 const ZONES: ZoneId[] = ['below', 'near', 'mid', 'far'];
 
 function PriceNote({ row, view }: { row: Row; view: PriceView }) {
-  if (view.live) return null;
+  if (view.live) {
+    // 实时价相对上一次内容更新时记录的价格：一眼看出“更新以来”谁动得多。
+    const last = row.lastPrice;
+    if (!last || view.price === null || !(last.value > 0)) return null;
+    const since = (view.price - last.value) / last.value;
+    const when = shortDate(last.asOf ?? last.recordedOn);
+    return (
+      <span className="block whitespace-nowrap text-[0.7rem] leading-tight text-ink-soft" title={`相对 ${when} 记录的 ${usd(last.value)}（上一次内容更新时写下的价格）`}>
+        较{when} <span className={`num ${since > 0 ? 'text-up' : since < 0 ? 'text-down' : ''}`}>{pct(since)}</span>
+      </span>
+    );
+  }
   if (view.price === null) return <span className="block text-[0.7rem] leading-tight text-ink-soft">无记录价</span>;
   const when = row.lastPrice?.asOf ? `${shortDate(row.lastPrice.asOf)} 记录` : `${shortDate(row.lastPrice?.recordedOn)} 更新时记录`;
   return (

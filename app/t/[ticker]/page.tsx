@@ -15,11 +15,13 @@ import {
   SnapshotSection,
   SourcesSection,
 } from '@/components/fundamentals';
+import { PriceChart } from '@/components/price-chart';
 import { QuotePanel } from '@/components/quote-panel';
 import { ValuationPanel } from '@/components/valuation-panel';
 import { RichText } from '@/components/rich-text';
 import { getData, getTicker } from '@/lib/data';
 import { usd, zhDate } from '@/lib/format';
+import { homeInputs } from '@/lib/fundamentals';
 
 type Params = { params: Promise<{ ticker: string }> };
 
@@ -57,7 +59,9 @@ export default async function TickerPage({ params }: Params) {
         <p className="mt-1 text-sm text-ink-soft">内容更新于 {zhDate(t.contentUpdatedOn)}</p>
       </header>
 
-      <QuotePanel ticker={t.ticker} strikePrice={t.strikePrice} exitPrice={t.exitPrice} lastPrice={t.lastPrice} lastPriceNote={t.lastPriceNote} />
+      <QuotePanel ticker={t.ticker} strikePrice={t.strikePrice} exitPrice={t.exitPrice} lastPrice={t.lastPrice} lastPriceNote={t.lastPriceNote} shares={homeInputs(t.fundamentals)?.shares ?? null} />
+
+      <PriceChart ticker={t.ticker} strikePrice={t.strikePrice} exitPrice={t.exitPrice} />
 
       <section aria-labelledby="key-h" className="card mt-6 border-l-4 border-l-navy px-4 py-4 sm:px-6 sm:py-5">
         <h2 id="key-h" className="font-serif text-xl font-semibold">

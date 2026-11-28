@@ -90,3 +90,27 @@ test('QUOTE_SOURCES 的解析', () => {
   assert.deepEqual(activeSources('stooq').map((s) => s.id), ['stooq']);
   assert.deepEqual(activeSources('nonsense').map((s) => s.id), ['yahoo-chart']);
 });
+
+test('走势：解析 Yahoo 日线、按当地日期去重、跳过空值；区间统计按收盘价', async () => {
+  const { historyStats, parseYahooHistory, sliceMonths } = await import('../lib/quotes/history.ts');
+  // 虚构样例：gmtoffset −18000（美东），时间戳是 9:30 开盘时刻。
+  const day = (d: string) => Date.parse(`${d}T14:30:00Z`) / 1000;
+  const body = {
+    chart: { result: [{
+      meta: { gmtoffset: -18000 },
+      timestamp: [day('2026-08-27'), day('2026-08-28'), day('2026-09-01'), day('2026-11-26'), day('2026-11-27')],
+      indicators: { quote: [{ close: [100, null, 120, 90, 95] }] },
+    }] },
+  };
+  const points = parseYahooHistory(body)!;
+  assert.deepEqual(points.map((p) => p.date), ['2026-08-27', '2026-09-01', '2026-11-26', '2026-11-27']);
+  const s = historyStats(points)!;
+  assert.equal(s.high.close, 120);
+  assert.equal(s.low.close, 90);
+  assert.ok(Math.abs(s.change - -0.05) < 1e-9);
+  assert.ok(Math.abs(s.fromHigh - (95 - 120) / 120) < 1e-9);
+  assert.deepEqual(sliceMonths(points, 3).map((p) => p.date), ['2026-08-27', '2026-09-01', '2026-11-26', '2026-11-27']);
+  assert.deepEqual(sliceMonths(points, 2).map((p) => p.date), ['2026-11-26', '2026-11-27']);
+  assert.equal(parseYahooHistory({ chart: { result: [] } }), null);
+  assert.equal(parseYahooHistory({ chart: { result: [{ timestamp: [day('2026-11-27')], indicators: { quote: [{ close: [1] }] } }] } }), null);
+});

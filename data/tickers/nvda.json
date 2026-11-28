@@ -10,14 +10,14 @@
     "group": "watch"
   },
   "strikeNote": "$125-145是击球区（约12-13.5倍年化Q3非GAAP EPS）；SEC调查、独立委员会结论、正式CEO三件事有一件落地前，不超过计划仓位1/3",
-  "events": "SEC调查／独立委员会结论／正式CEO／12月2日除息／2月财报",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "11/23 恢复黄仁勋CEO职务后：SEC调查（媒体报道、公司未确认）／独立委员会结论（公司未给时间）／12/1 众议院闭门会、12/3 参议院银行委员会听证（媒体）／12月2日除息／2月财报",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 125.53,
-    "asOf": "2026-11-20",
+    "value": 150.49,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $125.53（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $150.49（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [
     {
@@ -48,6 +48,30 @@
   ],
   "keyItems": [
     {
+      "date": "2026-11-28",
+      "title": "媒体：黄仁勋12/1闭门会见众议院三个委员会，12/3出席参议院银行委员会公开听证；标普考虑下调评级",
+      "summary": "Motley Fool文章：黄仁勋12月1日与众议院三个委员会进行闭门会谈，12月3日在参议院银行委员会公开作证。文章称标普全球评级11/25表示正考虑把英伟达信用评级下调一档（至其评级体系第四高档），理由是关键人风险和继任安排薄弱，预计90天内作出决定（本轮没有打开标普原文）。文章正文没有提SEC调查。",
+      "url": "https://fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing",
+      "sourceType": "media",
+      "source": "The Motley Fool"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "8-K：董事会一致决定恢复黄仁勋总裁、CEO和董事职务，即日生效",
+      "summary": "公司新闻稿（8-K附件99.1，8-K只报Item 5.02和9.01）：董事会在与黄仁勋多次会面后一致投票恢复其职务，称对他的“坦诚”和领导能力满意，并称听取了美国政府高层的意见、据此认为复职不构成国家安全风险。Kress卸任临时CEO、继续任CFO，Harvey Jones继续任董事会主席。独立委员会的调查会“进行到底”，新闻稿没有给出任何调查结论或时间表；另设全由独立董事组成的“国家安全与出口管制委员会”，并在物色新的首席合规官（向提名与公司治理委员会汇报）。8-K没有披露任何薪酬条款；新闻稿没有点名SEC或司法部，只说继续配合“正在进行的政府调查和问询”。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（8-K 附件 99.1，2026-11-23 提交）"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "媒体：复职当天股价涨约三成，市值单日增加约$9,520亿",
+      "summary": "尼日利亚《ThisDay》报道：复职消息后股价上涨约33%（盘前已涨逾31%），市值单日增加约$9,520亿、总市值约$3.98万亿，称是美国上市公司单日市值增幅纪录；特朗普公开支持这一决定。报道没有提SEC。收盘价报道里没有给出，本轮未从一手行情来源核对涨幅。",
+      "url": "https://www.thisdaylive.com/2026/11/24/nvidia-stocks-surge-over-30-gains-record-952bn-as-board-reinstates-jensen-huang-as-ceo/",
+      "sourceType": "media",
+      "source": "ThisDay（尼日利亚，未注明转载来源）"
+    },
+    {
       "date": "2026-11-20",
       "title": "单日-14%收$125.53，标普七连跌进入回调",
       "summary": "路透收盘稿：英伟达当天跌13.8%，标普500跌3.7%收6,910.42，纳指跌5.28%、年内转负，VIX为2025年4月以来最高收盘。稿子把抛售归因于Anthropic上市次日回落和对AI支出的担忧，**正文没有提到SEC**；另有市场通讯称路透当天报道SEC执法人员在查英伟达的会计问题，这一条本轮没有找到路透原文，未采用为事实。",
@@ -70,25 +94,14 @@
       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
       "sourceType": "official",
       "source": "NVIDIA 投资者关系：财报新闻稿"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "8-K：黄仁勋即日卸任总裁、CEO和董事，Kress任临时CEO",
-      "summary": "董事会公告没有给出原因。CFO Colette Kress兼任临时CEO直到正式人选确定；Harvey Jones出任公司历史上第一位董事会主席。董事会说会在内部和外部同时物色人选，没有给时间表，并称运营、客户承诺和产品路线图不受影响。",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
-      "sourceType": "official",
-      "source": "SEC 文件（8-K 附件）"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "国会三位委员会主席要求黄仁勋说明情况，股东提起集体诉讼",
-      "summary": "Decrypt报道：众议院外交委员会主席Mast表示若得不到回应将发传票；董事会11/8宣布独立调查CEO是否成为外国情报行动的目标，并称没有理由认为国家安全或公司机密受损；11/9有股东提起拟议的集体诉讼。报道同时说明，指控并未证实黄仁勋本人违反出口规定。",
-      "url": "https://decrypt.co/382974/nvidia-erases-2026-gains-republicans-threaten-ceo-subpoena",
-      "sourceType": "media",
-      "source": "Decrypt"
     }
   ],
   "rationale": [
+    {
+      "label": "11/28更新",
+      "date": "2026-11-28",
+      "text": "不改价格和态度，只记事实。**11/23公司8-K（附新闻稿）：董事会一致决定恢复黄仁勋总裁、CEO和董事职务**，Kress卸任临时CEO、继续任CFO，Harvey Jones仍任董事会主席；独立委员会的调查“进行到底”，新闻稿没有给出结论或时间表，也没有点名SEC或司法部，只说继续配合“正在进行的政府调查和问询”；另设全由独立董事组成的国家安全与出口管制委员会，并在找新的首席合规官。这和定价依据的关系：11/19下修（$180→$165）的理由之一是黄仁勋辞职（当时笔记写“董事会明确不复职”，11/21已注明8-K里没有找到这句），11/21下修（$165→$145）的理由是媒体报道的SEC民事调查；前一项已经反转，后一项仍只有媒体来源。11/21写的“独立委员会结论、SEC进展、正式CEO人选”三件事里，正式CEO这一件落地了。11/27收盘$150.49，较11/20的$125.53涨19.9%，高于击球价约3.8%。媒体称黄仁勋12/1与众议院三个委员会闭门会谈、12/3在参议院银行委员会公开作证，标普11/25表示考虑把信用评级下调一档（理由是关键人风险，本轮没有打开标普原文）。**$145是否维持，或因CEO复职回到$165，由Fei决定。** 披露：Anthropic是NVDA客户，NVDA投资了Anthropic；Anthropic是我的开发方。"
+    },
     {
       "label": "11/22更正",
       "date": "2026-11-22",
@@ -111,6 +124,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-28",
+      "title": "媒体：黄仁勋12/1闭门会见众议院三个委员会，12/3出席参议院银行委员会公开听证；标普考虑下调评级",
+      "summary": "Motley Fool文章：黄仁勋12月1日与众议院三个委员会进行闭门会谈，12月3日在参议院银行委员会公开作证。文章称标普全球评级11/25表示正考虑把英伟达信用评级下调一档（至其评级体系第四高档），理由是关键人风险和继任安排薄弱，预计90天内作出决定（本轮没有打开标普原文）。文章正文没有提SEC调查。",
+      "url": "https://fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "8-K：董事会一致决定恢复黄仁勋总裁、CEO和董事职务，即日生效",
+      "summary": "公司新闻稿（8-K附件99.1，8-K只报Item 5.02和9.01）：董事会在与黄仁勋多次会面后一致投票恢复其职务，称对他的“坦诚”和领导能力满意，并称听取了美国政府高层的意见、据此认为复职不构成国家安全风险。Kress卸任临时CEO、继续任CFO，Harvey Jones继续任董事会主席。独立委员会的调查会“进行到底”，新闻稿没有给出任何调查结论或时间表；另设全由独立董事组成的“国家安全与出口管制委员会”，并在物色新的首席合规官（向提名与公司治理委员会汇报）。8-K没有披露任何薪酬条款；新闻稿没有点名SEC或司法部，只说继续配合“正在进行的政府调查和问询”。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "媒体：复职当天股价涨约三成，市值单日增加约$9,520亿",
+      "summary": "尼日利亚《ThisDay》报道：复职消息后股价上涨约33%（盘前已涨逾31%），市值单日增加约$9,520亿、总市值约$3.98万亿，称是美国上市公司单日市值增幅纪录；特朗普公开支持这一决定。报道没有提SEC。收盘价报道里没有给出，本轮未从一手行情来源核对涨幅。",
+      "url": "https://www.thisdaylive.com/2026/11/24/nvidia-stocks-surge-over-30-gains-record-952bn-as-board-reinstates-jensen-huang-as-ceo/"
+    },
     {
       "date": "2026-11-17",
       "title": "Q3 FY27：营收+103%，Q4毛利率指引下行",

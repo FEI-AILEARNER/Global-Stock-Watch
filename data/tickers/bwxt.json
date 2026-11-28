@@ -11,13 +11,13 @@
   },
   "strikeNote": "$120-125（约24倍2027E EPS）；11/20收$108.54，约21倍2027E、23倍2026指引EPS",
   "events": "2月 Q4财报／首张美国新建核电设备订单（最迟2027上半年）",
-  "contentUpdatedOn": "2026-11-22",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 108.54,
-    "asOf": "2026-11-20",
+    "value": 116.57,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $108.54（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $116.57（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [
     {
@@ -81,6 +81,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-11",
+      "title": "两笔2028、2029年到期优先票据的现金要约收购结果：约93%被交回",
+      "summary": "公司经 Business Wire 发布：4.125% 2028年票据（未偿$4亿）交回$3.706亿，每$1,000本金付$983.15；4.125% 2029年票据（未偿$4亿）交回$3.713亿，每$1,000付$974.44，11/13结算，并取得修改契约所需的同意。要约以新票据发行完成为条件，这份公告没有写新票据的金额和利率。这是债务置换，不是本周（11/21后）的事，供补充“债务到期时间表”这一缺口参考。",
+      "url": "https://finviz.com/news/420996/bwx-technologies-inc-announces-pricing-terms-expiration-and-results-of-cash-tender-offers-and-consent-solicitations-for-its-4125-senior-notes-due-2028-and-4125-senior-notes-due-2029"
+    },
     {
       "date": "2026-11-02",
       "title": "Q3利润率超预期，但新建订单推迟",

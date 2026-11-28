@@ -10,17 +10,41 @@
     "group": "watch"
   },
   "strikeNote": "$230≈18倍2026指引中值EPS $12.65；11/20收$237.41，高约3%。政治风险折价后不上调",
-  "events": "2月 Q4财报与2027指引／FERC共址规则(2027H1)／Crane机组2027下半年重启",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "2月 Q4财报与2027指引／FERC共址规则(2027H1)／Crane机组2027下半年重启（Calpine并购要求的PJM剥离11/25已完成）",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 237.41,
-    "asOf": "2026-11-20",
+    "value": 238.1,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $237.41（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $238.1（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-11-25",
+      "title": "完成向LS Power出售PJM约4.4GW燃气电厂，Calpine并购要求的剥离全部完成",
+      "summary": "公司新闻稿：出售的是特拉华州和宾州的Bethlehem、York 1、York 2、Hay Road、Edge Moor五座以燃气为主的电厂，约4.4GW，协议是2026年3月签的。公司说这笔交易完成了收购Calpine时对司法部承诺的剥离，也满足了FERC对PJM资产的剥离要求。新闻稿没有写成交价和资金用途；媒体（Rigzone）称约$50亿（交割调整前），以公司原文没有给价格为准。",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+      "sourceType": "official",
+      "source": "Constellation 新闻稿"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "媒体：出售价约$50亿，由司法部和德州总检察长的反垄断和解要求",
+      "summary": "Rigzone引用双方声明：五座电厂约4.4GW、价格约$50亿（交割调整前），交易已完成；剥离是为和解联邦反垄断诉讼。价格只见于媒体报道，公司新闻稿没有给。",
+      "url": "https://rigzone.com/news/constellation_completes_5b_sale_of_44gw_pjm_assets_to_ls_power-26-nov-2026-185175-article",
+      "sourceType": "media",
+      "source": "Rigzone"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "子公司发行$10亿预资本化信托证券（P-Caps），为备用发债和信用证安排",
+      "summary": "Constellation Energy Generation, LLC的8-K：新设的Fells Point Funding Trust II卖出$10亿P-Caps，2031年10月31日强制赎回，所得投资美国国债；公司可随时要求信托买入最多$10亿、利率5.881%、2031年到期的优先票据，另按1.014%年费率付设施费。公司预计以这些国债为抵押另签一份信用证额度（德意志银行信托为代理）。这是一项备用融资安排，不是直接借入。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000116816526000023/ceg-20261124.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（8-K）：Constellation Energy Generation, LLC"
+    },
     {
       "date": "2026-11-12",
       "title": "电话会：Crane（三哩岛1号）重启仍按2027下半年；管理层称选举后的下跌“有点反应过度”",
@@ -64,6 +88,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-25",
+      "title": "完成向LS Power出售PJM约4.4GW燃气电厂，Calpine并购要求的剥离全部完成",
+      "summary": "公司新闻稿：出售的是特拉华州和宾州的Bethlehem、York 1、York 2、Hay Road、Edge Moor五座以燃气为主的电厂，约4.4GW，协议是2026年3月签的。公司说这笔交易完成了收购Calpine时对司法部承诺的剥离，也满足了FERC对PJM资产的剥离要求。新闻稿没有写成交价和资金用途；媒体（Rigzone）称约$50亿（交割调整前），以公司原文没有给价格为准。",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "媒体：出售价约$50亿，由司法部和德州总检察长的反垄断和解要求",
+      "summary": "Rigzone引用双方声明：五座电厂约4.4GW、价格约$50亿（交割调整前），交易已完成；剥离是为和解联邦反垄断诉讼。价格只见于媒体报道，公司新闻稿没有给。",
+      "url": "https://rigzone.com/news/constellation_completes_5b_sale_of_44gw_pjm_assets_to_ls_power-26-nov-2026-185175-article"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "子公司发行$10亿预资本化信托证券（P-Caps），为备用发债和信用证安排",
+      "summary": "Constellation Energy Generation, LLC的8-K：新设的Fells Point Funding Trust II卖出$10亿P-Caps，2031年10月31日强制赎回，所得投资美国国债；公司可随时要求信托买入最多$10亿、利率5.881%、2031年到期的优先票据，另按1.014%年费率付设施费。公司预计以这些国债为抵押另签一份信用证额度（德意志银行信托为代理）。这是一项备用融资安排，不是直接借入。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000116816526000023/ceg-20261124.htm"
+    },
     {
       "date": "2026-11-09",
       "title": "Q3大超预期，上调全年指引",

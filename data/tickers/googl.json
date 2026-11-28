@@ -13,11 +13,11 @@
   "events": "2月初：Q4财报与2027资本开支指引",
   "contentUpdatedOn": "2026-11-22",
   "lastPrice": {
-    "value": 265.29,
-    "asOf": "2026-11-20",
+    "value": 274.96,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $265.29（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $274.96（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [
     {

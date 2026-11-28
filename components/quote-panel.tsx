@@ -7,13 +7,16 @@ import { clock, useQuotes, viewPrice } from '@/components/use-quotes';
 import { marketCap, pct, usd, zhDate } from '@/lib/format';
 import type { LastPrice } from '@/lib/schema';
 
-export function QuotePanel({ ticker, strikePrice, exitPrice, lastPrice, lastPriceNote }: {
+export function QuotePanel({ ticker, strikePrice, exitPrice, lastPrice, lastPriceNote, shares }: {
   ticker: string; strikePrice: number; exitPrice: number; lastPrice: LastPrice | null; lastPriceNote?: string;
+  /** 财报封面股数（美元公司）；报价来源不给市值时用 现价 × 股数，与首页一致 */
+  shares?: number | null;
 }) {
   const symbols = useMemo(() => [ticker], [ticker]);
   const { status, quotes, refresh } = useQuotes(symbols);
   const v = viewPrice(status === 'ready' ? quotes[ticker] : null, lastPrice, strikePrice);
   const change = v.changePct;
+  const cap = v.marketCap ?? (shares && v.price !== null ? v.price * shares : null);
 
   return (
     <section aria-label="价格" className="card px-4 py-4 sm:px-5" data-quote-status={status}>
@@ -39,7 +42,8 @@ export function QuotePanel({ ticker, strikePrice, exitPrice, lastPrice, lastPric
         </div>
         <div>
           <dt className="text-xs text-ink-soft">市值</dt>
-          <dd className="num text-lg">{marketCap(v.marketCap)}</dd>
+          <dd className="num text-lg">{status === 'loading' ? '…' : marketCap(cap)}</dd>
+          {v.marketCap === null && cap !== null && status !== 'loading' && <dd className="text-xs text-ink-soft">现价 × 财报封面股数</dd>}
         </div>
         <div>
           <dt className="text-xs text-ink-soft">击球价</dt>
@@ -52,6 +56,9 @@ export function QuotePanel({ ticker, strikePrice, exitPrice, lastPrice, lastPric
         <div>
           <dt className="text-xs text-ink-soft">退出价</dt>
           <dd className="num text-lg">{usd(exitPrice)}</dd>
+          {v.price !== null && status !== 'loading' && (
+            <dd className="text-xs text-ink-soft" title="（退出价 − 现价）÷ 现价">距现价 <span className="num">{pct((exitPrice - v.price) / v.price)}</span></dd>
+          )}
         </div>
       </dl>
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-rule-soft pt-3 text-xs text-ink-soft">
