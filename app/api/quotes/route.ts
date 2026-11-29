@@ -1,28 +1,15 @@
-import { loadDataset } from '@/lib/load';
 import { CACHE_MS, activeSources, getQuotes } from '@/lib/quotes';
+import { SYMBOL, watchlistSymbols } from '@/lib/watchlist';
 
 // 报价接口：页面打开时由浏览器请求。只查监控清单里的代码；每个代码缓存 60 秒；
 // 取不到的代码返回 null，页面改用 JSON 里最后记录的价格。永远返回 200 和 JSON。
 
 export const dynamic = 'force-dynamic';
 
-const SYMBOL = /^[A-Z][A-Z0-9.]{0,7}$/;
 const MAX = 60;
 
-let symbolMap: Map<string, string> | null | undefined;
-function watchlist(): Map<string, string> | null {
-  if (symbolMap === undefined) {
-    try {
-      symbolMap = new Map(loadDataset().tickers.map((t) => [t.ticker, t.quoteSymbol ?? t.ticker]));
-    } catch {
-      symbolMap = null; // 函数包里读不到数据文件时：退回到只按格式检查代码
-    }
-  }
-  return symbolMap;
-}
-
 export async function GET(request: Request): Promise<Response> {
-  const list = watchlist();
+  const list = watchlistSymbols();
   const asked = (new URL(request.url).searchParams.get('symbols') ?? '')
     .split(',')
     .map((s) => s.trim().toUpperCase())

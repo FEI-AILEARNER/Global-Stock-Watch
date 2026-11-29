@@ -11,13 +11,13 @@
   },
   "strikeNote": "≤$40（对隐含对价约$45.2有约13%毛价差）；隐含对价＝$27＋0.40×RKLB股价，随RKLB浮动。11/20收$42.08，价差约7%",
   "events": "FCC裁定（答辩期11/9已结束）／2027年中交割／2027年3月EMSS合同到期续签",
-  "contentUpdatedOn": "2026-11-22",
+  "contentUpdatedOn": "2026-11-29",
   "lastPrice": {
-    "value": 42.08,
-    "asOf": "2026-11-20",
+    "value": 44.12,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $42.08（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $44.12（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [
     {
@@ -39,31 +39,44 @@
   ],
   "keyItems": [
     {
+      "date": "2026-11-17",
+      "title": "Iridium NTN Direct正式启用：基于3GPP标准的NB-IoT和直连手机服务",
+      "summary": "Iridium新闻稿：称这是第一项覆盖全球、基于3GPP标准的天基NB-IoT/D2D服务，走自己的低轨星座和L频段；初期在各地能否提供取决于当地监管。Nordic的NRF9151模组首个获认证，固件更新计划2027年1月。新闻稿没有价格、用户数或收入数字，也没有提到与Rocket Lab的合并。",
+      "url": "https://investor.iridium.com/2026-11-17-Iridium-Activates-Iridium-NTN-Direct-Worlds-First-Standards-based-NB-IoT-and-D2D-Service-with-Truly-Global-Coverage",
+      "sourceType": "official",
+      "source": "Iridium 新闻稿"
+    },
+    {
       "date": "2026-11-09",
-      "title": "收购方Rocket Lab：收购资金已通过ATM备齐，Iridium贷款方同意保留信贷安排",
-      "summary": "Rocket Lab的Q3新闻稿：收购Iridium的资金来自已完成的ATM增发；Iridium的贷款方批准交易后保留其信贷安排；Iridium股东已高票通过。对套利来说，融资风险基本排除，剩下的是监管（FCC）和RKLB股价对对价的影响。",
+      "title": "收购方Rocket Lab：收购资金已备齐，Iridium贷款方同意保留信贷安排",
+      "summary": "Rocket Lab Q3新闻稿：收购Iridium的资金来自已完成的ATM增发；Iridium贷款方批准交易后保留其信贷安排；Iridium股东已通过。剩下的主要关口是FCC。",
       "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm",
       "sourceType": "official",
       "source": "SEC 文件（8-K 附件）：Rocket Lab Q3 新闻稿"
     },
     {
-      "date": "2026-10-20",
-      "title": "Q3财报：营收$2.457亿(+8%)，净杠杆4.2倍；合并预计“2027年中前”完成",
-      "summary": "Iridium新闻稿（2026-10-20发布）：服务收入$1.875亿(+13%)，运营EBITDA $1.356亿(-1%)。总债务$21.59亿（含循环贷款$5,000万），净债务$20.6亿。9/24股东以99.6%赞成票通过合并。美国太空军9/11行使选择权把EMSS合同按原价延到2027年3月。季度股息拟从Q4起升到$0.16。新闻稿没有写对价条款，也没有给2026全年展望。",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001418819/000141881926000053/pressreleaseq32026.htm",
-      "sourceType": "official",
-      "source": "SEC 文件（8-K 附件）：Iridium Q3 新闻稿"
+      "date": "2026-11-04",
+      "title": "FCC审查中：SpaceX、Globalstar提出关切但都未正式反对",
+      "summary": "The Defense News：SpaceX要求FCC审视Iridium与Starlink关口站之间长期的干扰争议；Globalstar担心Rocket Lab作为其卫星平台供应商（MDA分包）可能接触敏感技术信息。两家都没有正式反对交易；反垄断审查8月已过，FCC授权仍待定，目标2027年中交割。",
+      "url": "https://www.thedefensenews.com/Rocket-Labs-8-Billion-Iridium-Deal-Faces-FCC-Scrutiny-After-SpaceX-and-Globalstar-Raise-Concerns/",
+      "sourceType": "media",
+      "source": "The Defense News"
     },
     {
       "date": "2026-09-15",
-      "title": "FCC公告：牌照控制权转让征求意见，再答复期11/9截止",
-      "summary": "FCC公告DA 26-985（GN Docket 26-257）：合并协议签于6/28；如果股票占对价的比例不低于40%，交易会有第二步合并。Team Telecom未被正式转介。答辩期已结束；公告本身没有写裁定期限。",
+      "title": "FCC就Rocket Lab收购Iridium的牌照转让征求意见，答辩期11/9结束",
+      "summary": "FCC公告DA 26-985（GN Docket 26-257）：意见10/15、答复10/30、再答复11/9截止。公告只定了答辩日程，没有写裁定期限。截至11/28本轮没有找到FCC的裁定。",
       "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.txt",
       "sourceType": "official",
       "source": "FCC 公告 DA 26-985"
     }
   ],
   "rationale": [
+    {
+      "label": "11/29确认",
+      "date": "2026-11-29",
+      "text": "Fei 11/29授权按Agent 4的判断处理11/21留下的待确认事项。**击球价$40、退出价$45维持**，口径不变（并购套利：隐含对价＝$27＋约0.40×RKLB股价）。按RKLB 11/27收$50.88算隐含对价约$47.4（笔记自己算），$40的毛价差约18%，$45对应价差约5%，即“价差收敛”的退出点；RKLB大幅波动时两个价位跟着对价重算，但不逐日改。FCC裁定仍是关键事实。"
+    },
     {
       "label": "11/21更新",
       "date": "2026-11-21",

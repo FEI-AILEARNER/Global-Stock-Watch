@@ -10,17 +10,41 @@
     "group": "avoid"
   },
   "strikeNote": "$60-85中性；<$70有边际。11/20收$127.79，已低于$135发行价，仍比$85高约50%",
-  "events": "特别委员会对与特斯拉合并的结论（原笔记预期12月，公司未给时间）／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "特别委员会对与特斯拉合并的结论（媒体称目标年底签约，公司未给时间）／12/8 锁定期到期（媒体说法，本轮未在招股书核对）／1月下旬 Q4财报",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 127.79,
-    "asOf": "2026-11-20",
+    "value": 133.59,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $127.79（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $133.59（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-11-25",
+      "title": "一周跌11%；约$320亿AI芯片债以8%以上收益率定价，12/8解禁",
+      "summary": "Yahoo Finance刊登的TIKR文章：SPCX 11/24收$125.81，一周跌11%。据彭博，11/19 SpaceX参与的超$400亿融资中$320亿为AI芯片债，多数收益率高于8%，由Apollo支持的信托买入英伟达芯片再租给SpaceX约5年。文章称锁定期12/8到期；彭博报道Anthropic是SpaceX Q3营收34.5%的客户，两家公司均未确认；SpaceX文件显示初始期满（2027年初）后任一方可提前90天终止算力协议。披露：Anthropic是我的开发方。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-sinks-11-week-32-090521183.html",
+      "sourceType": "media",
+      "source": "TIKR（Yahoo Finance 转载，引彭博）"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "FT：特斯拉与SpaceX争取年底前签全股票合并，但知情人称协议“还不近”",
+      "summary": "Electrek转述《金融时报》：两家朝年底期限推进全股票合并，合并后约$3.5万亿；知情人说协议还远。特斯拉特别委员会：Robyn Denholm（主席）、Kathleen Wilson-Thompson、Jack Hartung，顾问Evercore；SpaceX方：Roelof Botha、Randy Glein，顾问摩根士丹利和高盛。交易需特斯拉另开股东特别会、获全部流通票数过半；特斯拉年会12/3。两家公司没有发表声明，特别委员会没有结论。",
+      "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+      "sourceType": "media",
+      "source": "Electrek（转述《金融时报》）"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "英伟达恢复黄仁勋CEO职务带动AI股反弹，SPCX当天早盘涨约9.7%",
+      "summary": "Motley Fool：涨幅主要来自英伟达董事会恢复黄仁勋CEO职务后的AI股反弹；上周五约$440亿票据定价，为SpaceX数据中心购买英伟达Vera Rubin芯片融资（与TIKR的“$320亿”口径不同，二者是同一笔融资的不同统计）。同日弗吉尼亚州和俄勒冈州起诉SpaceX，指其Grok AI生成不当图像。文章没有提合并委员会进展。",
+      "url": "https://www.fool.com/investing/2026/11/23/why-spacex-stock-is-gaining-today/",
+      "sourceType": "media",
+      "source": "The Motley Fool"
+    },
     {
       "date": "2026-11-20",
       "title": "收$127.79（单日-7.7%），重新跌破$135发行价",
@@ -64,6 +88,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-25",
+      "title": "一周跌11%；约$320亿AI芯片债以8%以上收益率定价，12/8解禁",
+      "summary": "Yahoo Finance刊登的TIKR文章：SPCX 11/24收$125.81，一周跌11%。据彭博，11/19 SpaceX参与的超$400亿融资中$320亿为AI芯片债，多数收益率高于8%，由Apollo支持的信托买入英伟达芯片再租给SpaceX约5年。文章称锁定期12/8到期；彭博报道Anthropic是SpaceX Q3营收34.5%的客户，两家公司均未确认；SpaceX文件显示初始期满（2027年初）后任一方可提前90天终止算力协议。披露：Anthropic是我的开发方。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-sinks-11-week-32-090521183.html"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "FT：特斯拉与SpaceX争取年底前签全股票合并，但知情人称协议“还不近”",
+      "summary": "Electrek转述《金融时报》：两家朝年底期限推进全股票合并，合并后约$3.5万亿；知情人说协议还远。特斯拉特别委员会：Robyn Denholm（主席）、Kathleen Wilson-Thompson、Jack Hartung，顾问Evercore；SpaceX方：Roelof Botha、Randy Glein，顾问摩根士丹利和高盛。交易需特斯拉另开股东特别会、获全部流通票数过半；特斯拉年会12/3。两家公司没有发表声明，特别委员会没有结论。",
+      "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "英伟达恢复黄仁勋CEO职务带动AI股反弹，SPCX当天早盘涨约9.7%",
+      "summary": "Motley Fool：涨幅主要来自英伟达董事会恢复黄仁勋CEO职务后的AI股反弹；上周五约$440亿票据定价，为SpaceX数据中心购买英伟达Vera Rubin芯片融资（与TIKR的“$320亿”口径不同，二者是同一笔融资的不同统计）。同日弗吉尼亚州和俄勒冈州起诉SpaceX，指其Grok AI生成不当图像。文章没有提合并委员会进展。",
+      "url": "https://www.fool.com/investing/2026/11/23/why-spacex-stock-is-gaining-today/"
+    },
     {
       "date": "2026-11-17",
       "title": "分享$9.85亿发射合同；ARK、Appaloosa增持",

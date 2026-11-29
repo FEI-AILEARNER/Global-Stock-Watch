@@ -11,28 +11,36 @@
   },
   "strikeNote": "$35-40（Neutron前）；$40≈24倍年化Q4指引营收的市销率。11/20收$45.42，高约14%",
   "events": "★1月 Neutron贮箱水压／低温鉴定；FCC对收购Iridium的裁定；2月 Q4财报",
-  "contentUpdatedOn": "2026-11-22",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 45.42,
-    "asOf": "2026-11-20",
+    "value": 50.88,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $45.42（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $50.88（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
     {
+      "date": "2026-11-24",
+      "title": "CEO、CFO访谈：Iridium交割后用利润快速还债，2027年营收预计约$20亿",
+      "summary": "Advanced Television转述管理层视频访谈：收购Iridium最迟2027年中交割，交割后流动性估计$10-15亿，CFO称会用利润尽快还债；2027年营收约$20亿是管理层口头说法，不是书面指引。没有给Neutron日期，也没有FCC进展。",
+      "url": "https://www.advanced-television.com/2026/11/24/rocket-lab-well-have-no-debt/",
+      "sourceType": "media",
+      "source": "Advanced Television"
+    },
+    {
       "date": "2026-11-16",
-      "title": "Neutron：重做的一级贮箱1月做水压和低温鉴定，CEO拒绝给首飞日期",
-      "summary": "24/7 Wall St：此前的贮箱穹顶有缺陷、已失败过一次。CEO Peter Beck说在贮箱通过全部测试之前不想“一再说错”；CFO说在Neutron量产之前现金流为负的状况不会根本扭转。ATM已发行3,680万股，Q4指引按6.81亿加权股本。",
+      "title": "Neutron：CEO在一级贮箱通过全部测试前不给首飞日期",
+      "summary": "24/7 Wall St：Peter Beck说在贮箱“通过全部测试”之前不想一再说错；文章把重做的一级贮箱水压和低温鉴定当作近期关键事件。注意：标题写“1月”，正文没有写1月这个日期。本轮（11/21-11/28）没有找到贮箱鉴定的新进展。",
       "url": "https://247wallst.com/investing/2026/11/16/rocket-lab-investors-need-january-neutron-tank-test-success-to-move-toward-90-not-congressional-alignment/",
       "sourceType": "media",
       "source": "24/7 Wall St"
     },
     {
       "date": "2026-11-09",
-      "title": "Q3财报：营收$2.68亿(+73%)，积压约$35.7亿，现金$44.5亿",
-      "summary": "非GAAP毛利率38.4%，净亏损$7,970万，调整后EBITDA -$1,800万。Q4指引：营收$2.7-2.9亿，调整后EBITDA亏损$1,400-2,000万。Neutron首飞“不早于2027年”，但已有16次任务的积压，Q3新签超过$5.15亿Neutron发射合同。前九个月ATM融资$39.1亿；收购Iridium的资金已备齐，Iridium的贷款方同意交易后保留其信贷安排。",
+      "title": "Q3财报：营收$2.678亿(+73%)，积压约$36亿，现金$44.5亿",
+      "summary": "Q3营收$2.678亿（去年同期$1.551亿）；积压约$36亿，比Q2末增52%；9/30现金及等价物$44.5亿，另有有价证券$2.56亿。Q4指引营收$2.7-2.9亿、调整后EBITDA亏损$1,400-2,000万、基本加权股本6.81亿股（含约4,100万股A系列优先股）。新闻稿称收购Iridium资金已备齐（ATM完成、Iridium贷款方同意保留信贷安排）。新闻稿没有写Q4财报日期。",
       "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm",
       "sourceType": "official",
       "source": "SEC 文件（8-K 附件）：Q3 财报新闻稿"
@@ -40,7 +48,7 @@
     {
       "date": "2026-09-15",
       "title": "FCC就Rocket Lab收购Iridium的牌照转让征求意见，答辩期11/9结束",
-      "summary": "FCC公告（GN Docket 26-257）：意见10/15截止、答复10/30、再答复11/9。Team Telecom没有被正式转介，因为Iridium现有的网络安全协议在交割后继续适用。答辩期已经走完，接下来等FCC裁定；公告本身没有写裁定期限。",
+      "summary": "FCC公告DA 26-985（GN Docket 26-257）：意见10/15、答复10/30、再答复11/9截止。公告只定了答辩日程，没有写裁定期限。截至11/28本轮没有找到FCC的裁定。",
       "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.txt",
       "sourceType": "official",
       "source": "FCC 公告 DA 26-985"
@@ -64,6 +72,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-26",
+      "title": "Electron感恩节当天发射Synspective雷达卫星，全年第22次、创年度纪录",
+      "summary": "Space.com：任务名“Night Owls Never Sleep”，客户是Rocket Lab最大的客户、日本地球观测公司Synspective（Strix星座）。这是Electron今年第22次发射、创年度纪录，也是公司累计第101次发射。报道没有提到Neutron。",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "CEO、CFO访谈：Iridium交割后用利润快速还债，2027年营收预计约$20亿",
+      "summary": "Advanced Television转述Peter Beck和CFO Adam Spice的视频访谈：收购Iridium（约$80亿）最迟2027年中交割；Spice说交割后用利润尽快还债，交割后流动性估计$10-15亿，2027年营收预计约$20亿（管理层口头说法，非书面指引）；Archimedes发动机已完成大部分鉴定测试。文章没有给Neutron时间表，也没有FCC进展。",
+      "url": "https://www.advanced-television.com/2026/11/24/rocket-lab-well-have-no-debt/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "11/24股价-7.4%，公司当天无公告；本周SEC只有内部人Form 4/144",
+      "summary": "Trefis（Yahoo Finance转载）：RKLB 11/23涨9.3%后11/24跌7.4%，期间公司没有财报或SEC文件，航天同业一起下跌；下一份财报在2027年2月（未给具体日期）。SEC提交记录显示11/18-11/27只有内部人Form 4和Form 144（拟出售申报），11/9之后没有8-K。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/did-rocket-lab-stock-fall-122507185.html"
+    },
     {
       "date": "2026-11-17",
       "title": "未入选$9.85亿发射合同，股价-4%",

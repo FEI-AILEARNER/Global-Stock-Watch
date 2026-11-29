@@ -11,13 +11,13 @@
   },
   "strikeNote": "$14-18（期权费合理区）：每股现金及有价证券约$16.0；$18≈现金的1.12倍。11/20收$19.85",
   "events": "未来12个月：Aurora-INL主设备安装／2027：首批同位素交付",
-  "contentUpdatedOn": "2026-11-22",
+  "contentUpdatedOn": "2026-11-28",
   "lastPrice": {
-    "value": 19.85,
-    "asOf": "2026-11-20",
+    "value": 20.85,
+    "asOf": "2026-11-27",
     "approx": false,
-    "quote": "11/20 收盘价 $19.85（Yahoo Finance 图表接口，2026-11-21 读取）",
-    "recordedOn": "2026-11-21"
+    "quote": "11/27 收盘价 $20.85（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
+    "recordedOn": "2026-11-28"
   },
   "priceChanges": [],
   "keyItems": [
@@ -64,6 +64,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-11-24",
+      "title": "核能股先涨后跌：OKLO盘中跌约7%至$19.26",
+      "summary": "24/7 Wall St.：11/23 能源燃料公司（Energy Fuels）宣布增产计划带动铀和核能股反弹，11/24 随科技股回落，OKLO 盘中约$19.26、年内跌约73%、市值约$37.6亿，SMR 盘中约$3.32。文章没有引用任何 Oklo 或 NuScale 本身的新消息。（文中涨幅数字前后不一致，只记跌后的价格。）",
+      "url": "https://247wallst.com/investing/2026/11/24/oklo-slides-7-as-mondays-nuclear-rebound-fades-nuscale-power-and-energy-fuels-drop-6/"
+    },
     {
       "date": "2026-11",
       "title": "OKLO与NuScale一周跌15%",

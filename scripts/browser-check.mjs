@@ -99,6 +99,13 @@ await shot('desktop-home-sorted');
 await open('/', 390, 844);
 check((await evaluate(`[...document.querySelectorAll('[data-ticker-card]')].filter((r) => r.offsetParent).length`)) > 0 && (await evaluate(`${visibleRows}.length`)) === 0, '手机宽度显示卡片、不显示表格');
 
+console.log('详情页的价格走势');
+await open(`/t/${detail}`, 1360, 1000);
+for (let i = 0; i < 40 && (await evaluate(`document.querySelector('[data-history-status]')?.dataset.historyStatus`)) === 'loading'; i += 1) await sleep(250);
+const hist = await evaluate(`document.querySelector('[data-history-status]')?.dataset.historyStatus`);
+check(hist === 'ready' || hist === 'failed', `走势区块加载完成（${hist}）`);
+if (hist === 'ready') check((await evaluate(`document.querySelectorAll('[aria-labelledby="chart-h"] svg path').length`)) > 0, '走势图画出了折线');
+
 check(pageErrors.length === 0, `页面没有报错${pageErrors.length ? '：' + pageErrors.join(' | ') : ''}`);
 console.log(failures.length === 0 ? `\n全部通过。截图在 ${outDir}` : `\n${failures.length} 项没有通过。截图在 ${outDir}`);
 socket.close();
