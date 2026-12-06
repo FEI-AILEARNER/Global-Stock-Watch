@@ -10,17 +10,25 @@
     "group": "avoid"
   },
   "strikeNote": "$60-85中性；<$70有边际。11/20收$127.79，已低于$135发行价，仍比$85高约50%",
-  "events": "特别委员会对与特斯拉合并的结论（媒体称目标年底签约，公司未给时间）／12/8 锁定期到期（媒体说法，本轮未在招股书核对）／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-11-28",
+  "events": "12/8 锁定期解禁（媒体说法，股数说法不一，本轮仍未在招股书核对）／特别委员会对与特斯拉合并的结论（特斯拉董事长12/3：尚未达成协议）／1月下旬 Q4财报",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 133.59,
-    "asOf": "2026-11-27",
+    "value": 132.01,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $133.59（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $132.01（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-04",
+      "title": "Motley Fool：12/4下跌主要随AI股抛售，以及Denholm称合并“不能保证”",
+      "summary": "Motley Fool：SPCX 12/4收$132.01、-4.85%，文章把下跌归因于AI板块抛售（WSJ关于OpenAI收入的报道）和特斯拉董事长Denholm 12/3说合并不能保证达成。文中没有提锁定期。",
+      "url": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today",
+      "sourceType": "media",
+      "source": "The Motley Fool"
+    },
     {
       "date": "2026-11-25",
       "title": "一周跌11%；约$320亿AI芯片债以8%以上收益率定价，12/8解禁",
@@ -60,17 +68,14 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-boards-confirm-special-committees-on-potential-combination-as-megapack-deals-and-terafab-plans-deepen-ties/cZxwF7cRBDj",
       "sourceType": "media",
       "source": "Stocktwits（据公司季度报告）"
-    },
-    {
-      "date": "2026-10-20",
-      "title": "Q3财报：营收$146亿(+161%)，净利$44亿；单季资本开支$196亿，Q4预计$350-400亿",
-      "summary": "美联社：每股盈利$0.35，扭亏。AI业务成为营收最大的板块，Starlink仍是利润最大的来源。资本开支接近去年同期的三倍，且公司预计Q4还要再翻一倍左右——单季资本开支已超过单季营收。马斯克说合并“可能在酝酿”，但认为把它当成确定的事“言过其实”。（11/22独立审核：单季资本开支和Q4预期在10-Q前段没有核对到；10-Q只给前三季资本开支合计$480.69亿。）",
-      "url": "https://www.clickorlando.com/business/2026/10/20/spacex-turns-a-profit-after-a-string-of-losses-as-its-satellite-and-computer-leasing-businesses-soar/",
-      "sourceType": "media",
-      "source": "美联社（ClickOrlando 转载）"
     }
   ],
   "rationale": [
+    {
+      "label": "12/6更新",
+      "date": "2026-12-06",
+      "text": "不改价格和态度，只记事实。12/4收$132.01，略低于$135的发行价，比击球价$85高约55%。与特斯拉的合并：特斯拉董事长12/3说尚未达成协议、不能保证会达成（路透）。**12/8锁定期到期仍没有在招股书原文核对**：本轮打开了424B4，但读取工具拿到的副本在“定向配售”一段截断，没有读到锁定条款那几节；媒体说12/8解禁的股数从3.42亿到7.98亿不等，互相矛盾，所以不写具体股数。“不买”的态度不变。"
+    },
     {
       "label": "11/21更新",
       "date": "2026-11-21",
@@ -88,6 +93,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-04",
+      "title": "Motley Fool：12/4下跌主要随AI股抛售，以及Denholm称合并“不能保证”",
+      "summary": "Motley Fool：SPCX 12/4收$132.01、-4.85%，文章把下跌归因于AI板块抛售（WSJ关于OpenAI收入的报道）和特斯拉董事长Denholm 12/3说合并不能保证达成。文中没有提锁定期。",
+      "url": "https://fool.com/investing/2026/12/04/why-spacex-stock-is-down-today"
+    },
     {
       "date": "2026-11-25",
       "title": "一周跌11%；约$320亿AI芯片债以8%以上收益率定价，12/8解禁",

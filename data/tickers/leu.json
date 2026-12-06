@@ -11,13 +11,13 @@
   },
   "strikeNote": "≤$85（约3.7倍2026营收指引中值的市销率）小仓位；且须先看到Piketon长期租约和HALEU资金来源",
   "events": "12/7 投资者日（Piketon，美东9点直播）／12/31前：DOE是否签Piketon长期租约／2月 Q4财报／FY2027预算",
-  "contentUpdatedOn": "2026-11-29",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 85.43,
-    "asOf": "2026-11-27",
+    "value": 83.5,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $85.43（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $83.50（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [
     {

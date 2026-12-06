@@ -11,13 +11,13 @@
   },
   "strikeNote": "≤$40（对隐含对价约$45.2有约13%毛价差）；隐含对价＝$27＋0.40×RKLB股价，随RKLB浮动。11/20收$42.08，价差约7%",
   "events": "FCC裁定（答辩期11/9已结束）／2027年中交割／2027年3月EMSS合同到期续签",
-  "contentUpdatedOn": "2026-11-29",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 44.12,
-    "asOf": "2026-11-27",
+    "value": 45.72,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $44.12（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $45.72（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [
     {
@@ -38,6 +38,14 @@
     }
   ],
   "keyItems": [
+    {
+      "date": "2026-12-03",
+      "title": "与美国国家地理学会合作三年，为探险者提供铱星设备和服务",
+      "summary": "公司新闻稿：三年合作，影响小。同页11/25至12/6的标题里没有FCC批准或并购进展；本轮也没有找到FCC对Rocket Lab收购案的裁定（只找到9/15的受理公告，答辩期11/9结束）。",
+      "url": "https://finviz.com/news/429832/national-geographic-society-and-iridium-expand-partnership-to-connect-and-protect-explorers-in-the-worlds-most-remote-places",
+      "sourceType": "official",
+      "source": "Iridium新闻稿（经Finviz转载）"
+    },
     {
       "date": "2026-11-17",
       "title": "Iridium NTN Direct正式启用：基于3GPP标准的NB-IoT和直连手机服务",
@@ -94,6 +102,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-03",
+      "title": "与美国国家地理学会合作三年，为探险者提供铱星设备和服务",
+      "summary": "公司新闻稿：三年合作，影响小。同页11/25至12/6的标题里没有FCC批准或并购进展；本轮也没有找到FCC对Rocket Lab收购案的裁定（只找到9/15的受理公告，答辩期11/9结束）。",
+      "url": "https://finviz.com/news/429832/national-geographic-society-and-iridium-expand-partnership-to-connect-and-protect-explorers-in-the-worlds-most-remote-places"
+    },
     {
       "date": "2026-11-03",
       "title": "Globalstar就合并向FCC提出附条件要求",

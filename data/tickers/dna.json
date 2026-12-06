@@ -11,13 +11,13 @@
   },
   "strikeNote": "$5-6现金价值区：不受限现金及有价证券每股约$4.4，加上受限部分约$5.7。11/20收$7.46",
   "events": "3月初 Q4财报（全年现金消耗指引$1.25-1.5亿）",
-  "contentUpdatedOn": "2026-11-28",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 7.46,
-    "asOf": "2026-11-27",
+    "value": 7.27,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $7.46（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $7.27（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
