@@ -11,16 +11,24 @@
   },
   "strikeNote": "$350-450正常化（中周期EPS $25-35×12-15倍）；11/20收$594.51，仍高约32%",
   "events": "★12/17（周四）盘后 FQ1财报，电话会美东16:30（公司11/19公告）",
-  "contentUpdatedOn": "2026-11-28",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 646.95,
-    "asOf": "2026-11-27",
+    "value": 727.08,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $646.95（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $727.08（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-01",
+      "title": "媒体：CEO在UBS会议上称新签多份长期供货协议，部分延续到2031年以后",
+      "summary": "Stocktwits报道：Mehrotra说在已有的26份供货协议之外又签了新的，部分超过2031年；原话称协议价格下限对应的利润率高于过去的峰值利润率（“the floor has margins that are greater than the past peak margins”）。当天MU涨近6%至$731.58。“超过2031年”是转述，会议录音本轮没有打开。",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh",
+      "sourceType": "media",
+      "source": "Stocktwits"
+    },
     {
       "date": "2026-11-19",
       "title": "公司公告：FQ1财报电话会定于12月17日（周四）山地时间下午2:30",
@@ -48,6 +56,11 @@
   ],
   "rationale": [
     {
+      "label": "12/6更新",
+      "date": "2026-12-06",
+      "text": "不改价格和态度，只记事实。12/4收$727.08，比击球价$450高约62%，一周+12.4%。12/1 CEO在UBS会议上说又签了延续到2031年以后的长约、价格下限对应的利润率高于过去峰值（媒体转述）。这正是“顶部信号已现”要检验的东西：如果长约的价格下限是真的，周期顶部的盈利就不会像以往那样塌；但协议条款没有公开，“下限”在下行周期里能否执行也没有先例。12/17盘后FQ1财报（公司公告）是核对的机会：看长约收入占比、合同负债（预付款）和下一季指引。"
+    },
+    {
       "label": "11/21更新",
       "date": "2026-11-21",
       "text": "11/20收$594.51（单日-13.9%），11/16以来再跌17%，仍比击球价$450高约32%。**击球价$450、退出价$900维持。**估值口径不变：中周期EPS $25-35×12-15倍＝$350-450。按FQ1指引EPS $38.15年化约$153，现价不到4倍——周期顶部的盈利不能用来定价，这条不因为又跌了一截而改。靠什么赚钱：DRAM和HBM，最近一季毛利率87%。逻辑成立的关键条件（指重新变得可买）：价格回到正常化盈利能解释的区间，或者长约证明这轮谷底比历史浅。最大的风险：现货价已连续回落、合约价涨幅逐季收窄（Q2约80%→Q3约40%→Q4约20%），一旦合约价转跌，盈利下修的速度会远快于股价已反映的。下一个要看的：12月FQ1财报的合约价和资本开支表述。$900退出价若已机械执行则无需动作。"
@@ -64,6 +77,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-01",
+      "title": "媒体：CEO在UBS会议上称新签多份长期供货协议，部分延续到2031年以后",
+      "summary": "Stocktwits报道：Mehrotra说在已有的26份供货协议之外又签了新的，部分超过2031年；原话称协议价格下限对应的利润率高于过去的峰值利润率（“the floor has margins that are greater than the past peak margins”）。当天MU涨近6%至$731.58。“超过2031年”是转述，会议录音本轮没有打开。",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh"
+    },
     {
       "date": "2026-11-19",
       "title": "公司公告：FQ1财报电话会定于12月17日（周四）山地时间下午2:30",

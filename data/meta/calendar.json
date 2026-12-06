@@ -1,38 +1,7 @@
 {
-  "asOf": "2026-11-28",
-  "source": "Agent 4，2026-11-28 更新（在 11/21 日历的基础上增删）",
+  "asOf": "2026-12-06",
+  "source": "Agent 4，2026-12-06 更新（在 11/28 日历的基础上增删）",
   "items": [
-    {
-      "text": "12/1 黄仁勋与众议院三个委员会闭门会谈；12/3 参议院银行委员会公开听证（媒体）",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "text": "12/2 AMAT CEO在UBS会议发言；12/3 GEV CEO在高盛会议炉边谈话",
-      "tickers": [
-        "AMAT",
-        "GEV"
-      ]
-    },
-    {
-      "text": "12/2 NVDA股息登记日（$0.25，12/23支付）",
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "text": "12/3 特斯拉年度股东大会（投票截止12/2晚）",
-      "tickers": [
-        "TSLA"
-      ]
-    },
-    {
-      "text": "12/4 台积电凤凰城厂扩建奠基（媒体）",
-      "tickers": [
-        "TSM"
-      ]
-    },
     {
       "text": "12/7 Centrus投资者日（Piketon）",
       "tickers": [
@@ -40,23 +9,30 @@
       ]
     },
     {
-      "text": "12/8 SpaceX锁定期到期（媒体说法，未在招股书核对）",
+      "text": "12/8 SpaceX锁定期解禁（媒体说法，股数说法不一，未在招股书核对）；12/8 AMAT高管在Wells Fargo会议发言",
       "tickers": [
-        "SPCX"
+        "SPCX",
+        "AMAT"
       ]
     },
     {
-      "text": "12/8-9 FOMC（12/9公布，附经济预测；美联储官网日历11/28核对。11/21笔记：期货已完全计入加息25bp，本轮未重新核对）",
+      "text": "12/8-9 FOMC（12/9公布，附经济预测）；媒体称市场主流预期加息25bp",
       "tickers": []
     },
     {
-      "text": "12/9 盘后 AVGO Q4与FY2026财报",
+      "text": "12/9前后 NVDA Q3 10-Q（12/4 NT 10-Q：在延期期限内提交，公司未给日期；“12/9”是媒体说法）",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "text": "12/9 盘后 AVGO Q4与FY2026财报（电话会美东17:00，公司IR页12/6核对）",
       "tickers": [
         "AVGO"
       ]
     },
     {
-      "text": "12/10 TSM 11月营收；ERCOT大负荷并网审计报告。12/17 德州公用事业委员会开会（律所整理）",
+      "text": "12/10 TSM 11月营收；11月CPI。ERCOT大负荷并网审计报告（律所整理，本轮未找到原文）；12/17 德州公用事业委员会开会",
       "tickers": [
         "TSM",
         "VST"
@@ -69,13 +45,19 @@
       ]
     },
     {
+      "text": "12/23 NVDA股息支付（$0.25）",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
       "text": "12/31前 DOE是否与Centrus完成Piketon长期续租",
       "tickers": [
         "LEU"
       ]
     },
     {
-      "text": "随时：SpaceX与特斯拉特别委员会对合并的结论（媒体称目标年底签约，公司未给时间）",
+      "text": "随时：SpaceX与特斯拉特别委员会对合并的结论（特斯拉董事长12/3：尚未达成协议、不能保证会达成）",
       "tickers": [
         "SPCX",
         "TSLA"
@@ -86,6 +68,12 @@
       "tickers": [
         "RKLB",
         "IRDM"
+      ]
+    },
+    {
+      "text": "1月初 TSLA Q4交付量",
+      "tickers": [
+        "TSLA"
       ]
     },
     {
@@ -101,7 +89,7 @@
       ]
     },
     {
-      "text": "1月下旬 GEV财报",
+      "text": "1月下旬 GEV财报与2027指引",
       "tickers": [
         "GEV"
       ]
@@ -119,12 +107,13 @@
       ]
     },
     {
-      "text": "随时：NVDA的SEC调查和独立委员会结论；FCC对RKLB–IRDM的裁定；ENTRA1–TVA购电协议",
+      "text": "随时：NVDA独立委员会结论、台湾受管制产品出货复核；FCC对RKLB–IRDM的裁定；ENTRA1–TVA购电协议；英国与X-energy／Centrica哈特尔浦项目的融资谈判",
       "tickers": [
         "NVDA",
         "RKLB",
         "IRDM",
-        "SMR"
+        "SMR",
+        "XE"
       ]
     },
     {

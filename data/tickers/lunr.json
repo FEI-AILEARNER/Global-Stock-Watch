@@ -11,13 +11,13 @@
   },
   "strikeNote": "$14；11/20收$8.78，按约2.18亿总股本推算约2.0倍2026营收指引的市销率。分三批",
   "events": "2027年3-4月：Altus-1发射／IM-3（2027）／3月 Q4财报",
-  "contentUpdatedOn": "2026-11-28",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 10,
-    "asOf": "2026-11-27",
+    "value": 10.47,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $10（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $10.47（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [

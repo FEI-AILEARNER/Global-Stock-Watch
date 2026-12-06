@@ -10,17 +10,33 @@
     "group": "speculative"
   },
   "strikeNote": "$8-10：（现金及投资$18.1亿＋DOE对Long Mott的分摊约$21.5亿）÷约4.07亿股≈$9.7。11/20收$8.79",
-  "events": "2027：Dow对Long Mott的初步投资决定／TX-1燃料厂设备安装",
-  "contentUpdatedOn": "2026-11-22",
+  "events": "2027：Dow对Long Mott的初步投资决定／TX-1燃料厂设备安装／英国哈特尔浦项目与政府的融资谈判（12/3进入先进核能项目管线，非资金承诺）",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 8.31,
-    "asOf": "2026-11-27",
+    "value": 8.53,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $8.31（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $8.53（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-03",
+      "title": "英国政府原则上认可X-energy与Centrica的哈特尔浦项目，首个进入“先进核能项目管线”",
+      "summary": "英国能源安全与净零部：项目最多12台先进模块化反应堆，可为150万户供电、最多2,500个岗位。进入管线**不是资金承诺，也不是规划或监管批准**：政府与两家公司接下来“探讨融资需求”，任何支持都要通过合同；仍需监管、规划、商业和政府的进一步批准，并证明对电力用户物有所值；可以与国家财富基金接洽。没有写时间表和装机容量。",
+      "url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+      "sourceType": "official",
+      "source": "英国政府 DESNZ"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "任命Carlos F. Aguilar为董事（11/30生效）",
+      "summary": "公司新闻稿：Aguilar曾任Texas Central Partners总裁兼CEO、Bechtel高管、ERCOT董事，进入提名与公司治理委员会。",
+      "url": "https://finviz.com/news/428305/x-energy-announces-appointment-of-mega-project-experienced-executive-carlos-f-aguilar-to-board-of-directors",
+      "sourceType": "official",
+      "source": "X-energy新闻稿（经Finviz转载）"
+    },
     {
       "date": "2026-11-12",
       "title": "Q3财报：营收和补助$6,630万(+118%)，期末现金及投资$18.1亿、无债务",
@@ -48,6 +64,11 @@
   ],
   "rationale": [
     {
+      "label": "12/6更新",
+      "date": "2026-12-06",
+      "text": "不改价格和态度，只记事实。12/4收$8.53（单日-9.2%，本轮没有找到个股原因），比击球价$10低约15%。12/3英国政府原则上认可与Centrica的哈特尔浦项目（最多12台），是Dow的Long Mott之外第二个有名有姓的潜在部署地点；但政府原文写明这不是资金承诺、也不是监管批准，所以它增加的是期权的数量，不是订单。“投机小仓”的态度不变。"
+    },
+    {
       "label": "11/21更新",
       "date": "2026-11-21",
       "text": "11/20收$8.79（单日-9.4%），已低于击球价$10约12%。**击球价$10、退出价$40维持。**这次把“白送区”的算术用最新数字重做了一遍：现金及投资$18.1亿、无债务，加上能源部对Long Mott项目约$21.5亿的分摊，除以约4.07亿股（完全摊薄）约$9.7，与$10吻合；只算公司自己的现金是每股$4.4，现价约2倍——所以“白送”要打引号，DOE的钱是给项目的，不是给股东的。靠什么赚钱：现在靠工程服务收入和政府补助（Q3 $6,630万），远期靠卖Xe-100反应堆和TRISO燃料。逻辑成立的关键条件：Dow在2027年做出投资决定；TX-1燃料厂按期投产。最大的风险：每季净亏损$8,000万以上，商运要到2030年代初，中间任何一环推迟都要再融资；长久期资产对利率最敏感。下一个要看的：Dow的投资决定。11/9拿到建造许可后股价继续下跌，再次印证“兑现即顶”。XE+OKLO+SMR是同一注，合计不超过该栏约1/3。"
@@ -63,5 +84,18 @@
       "text": "依据：市值≈现金$9.4亿＋DOE已承诺分摊时，等于平台白送。跑道4-5年，三张SMR彩票里赔率最好"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "date": "2026-12-03",
+      "title": "英国政府原则上认可X-energy与Centrica的哈特尔浦项目，首个进入“先进核能项目管线”",
+      "summary": "英国能源安全与净零部：项目最多12台先进模块化反应堆，可为150万户供电、最多2,500个岗位。进入管线**不是资金承诺，也不是规划或监管批准**：政府与两家公司接下来“探讨融资需求”，任何支持都要通过合同；仍需监管、规划、商业和政府的进一步批准，并证明对电力用户物有所值；可以与国家财富基金接洽。没有写时间表和装机容量。",
+      "url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "任命Carlos F. Aguilar为董事（11/30生效）",
+      "summary": "公司新闻稿：Aguilar曾任Texas Central Partners总裁兼CEO、Bechtel高管、ERCOT董事，进入提名与公司治理委员会。",
+      "url": "https://finviz.com/news/428305/x-energy-announces-appointment-of-mega-project-experienced-executive-carlos-f-aguilar-to-board-of-directors"
+    }
+  ]
 }

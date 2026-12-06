@@ -10,17 +10,33 @@
     "group": "wait"
   },
   "strikeNote": "$230-260；<$200击球。11/20收$345.82，仍比$260高约33%",
-  "events": "12/3 年度股东大会（投票截止12/2）／特别委员会对与SpaceX合并的结论（媒体称目标年底签约，公司未给时间）／1月初 Q4交付量／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-11-29",
+  "events": "特别委员会对与SpaceX合并的结论（Denholm 12/3：尚未达成协议、不能保证会达成；媒体称目标圣诞节前或年底谈定）／1月初 Q4交付量／1月下旬 Q4财报",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 400,
-    "asOf": "2026-11-27",
+    "value": 410.65,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $400（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $410.65（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-03",
+      "title": "年度股东大会表决结果：三名董事当选，Denholm反对票约7.1亿股",
+      "summary": "8-K第5.07项：Musk赞成27.79亿股、反对1.28亿股；董事长Denholm赞成21.94亿股、反对7.10亿股，反对票明显多于另外两人；Straubel赞成27.20亿股、反对1.86亿股。高管薪酬咨询性投票、续聘普华永道均通过。8-K只有这三项议案，没有与SpaceX合并的内容。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077324/tsla-20261203.htm",
+      "sourceType": "official",
+      "source": "SEC 8-K"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "路透：Denholm称与SpaceX合并“取得进展，但尚未达成协议，也不能保证会达成”",
+      "summary": "路透（TimesLIVE转载）：Denholm在股东大会上说“我们在取得进展，但还没有达成协议，也不能保证会达成”，特别委员会和顾问在与SpaceX处理“一系列复杂问题”。合并不在议程上，公司和马斯克拒绝回答相关问题。马斯克说Model S、Model X已停产，今后专注自动驾驶运输和机器人。",
+      "url": "https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/",
+      "sourceType": "media",
+      "source": "Reuters（TimesLIVE转载）"
+    },
     {
       "date": "2026-11-24",
       "title": "英国《金融时报》：特斯拉与SpaceX以年底为目标谈全股票合并，但知情人称协议还不近",
@@ -52,17 +68,14 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-boards-confirm-special-committees-on-potential-combination-as-megapack-deals-and-terafab-plans-deepen-ties/cZxwF7cRBDj",
       "sourceType": "media",
       "source": "Stocktwits（据公司季度报告）"
-    },
-    {
-      "date": "2026-10-21",
-      "title": "Q3财报：营收$280.5亿（同比持平），经营利润率2.6%，自由现金流$15.3亿",
-      "summary": "Electrek：经营利润$7.18亿（-56%）；自由现金流$15.3亿（去年同期$39.9亿，Q2为-$10.9亿）。前三季资本开支$130.1亿，全年指引“超过$250亿”，Q3股东信未更新指引。公司股东信原文本轮仍未打开，数字以Electrek为准。",
-      "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
-      "sourceType": "media",
-      "source": "Electrek"
     }
   ],
   "rationale": [
+    {
+      "label": "12/6更新",
+      "date": "2026-12-06",
+      "text": "不改价格和态度，只记事实。12/4收$410.65，比击球价$260高约58%。12/3股东大会：董事全部当选，但董事长Denholm（领导与SpaceX谈判的特别委员会）的反对票约7.1亿股，是马斯克的5倍多，说明有相当一部分股东对董事会的独立性有意见。Denholm说合并“尚未达成协议，也不能保证会达成”（路透）。合并条款仍没有公开，“等待”的态度不变：没有条款就算不出换股比例对TSLA的稀释或溢价。马斯克说Model S、Model X已停产（媒体），汽车业务进一步让位给自动驾驶和机器人，估值更依赖还没有收入的部分。"
+    },
     {
       "label": "11/29确认",
       "date": "2026-11-29",
@@ -85,6 +98,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-03",
+      "title": "年度股东大会表决结果：三名董事当选，Denholm反对票约7.1亿股",
+      "summary": "8-K第5.07项：Musk赞成27.79亿股、反对1.28亿股；董事长Denholm赞成21.94亿股、反对7.10亿股，反对票明显多于另外两人；Straubel赞成27.20亿股、反对1.86亿股。高管薪酬咨询性投票、续聘普华永道均通过。8-K只有这三项议案，没有与SpaceX合并的内容。",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077324/tsla-20261203.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "路透：Denholm称与SpaceX合并“取得进展，但尚未达成协议，也不能保证会达成”",
+      "summary": "路透（TimesLIVE转载）：Denholm在股东大会上说“我们在取得进展，但还没有达成协议，也不能保证会达成”，特别委员会和顾问在与SpaceX处理“一系列复杂问题”。合并不在议程上，公司和马斯克拒绝回答相关问题。马斯克说Model S、Model X已停产，今后专注自动驾驶运输和机器人。",
+      "url": "https://www.timeslive.co.za/motoring/2026-12-04-tesla-spacex-yet-to-agree-on-mega-merger/"
+    },
     {
       "date": "2026-11-24",
       "title": "英国《金融时报》：特斯拉与SpaceX以年底为目标谈全股票合并，但知情人称协议还不近",

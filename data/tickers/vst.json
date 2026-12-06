@@ -10,14 +10,14 @@
     "group": "in-zone"
   },
   "strikeNote": "$150≈9.0倍2027E EV/EBITDA（净债务按9/30 XBRL $184亿加10/30收购现金$22亿和承接债务$17亿粗算约$223亿，公司未给备考数）；11/20收$115.25约7.6倍。德州立法会期给出数据中心政策前，以首批为限",
-  "events": "12/10 ERCOT大负荷并网审计报告、12/17 德州公用事业委员会开会（律所整理）／1/12 立法会期开始、1/19 新州长就职／2月 Q4财报",
-  "contentUpdatedOn": "2026-11-29",
+  "events": "西德州数据中心合资第一期（2027年四季度投运目标）／12/10 ERCOT大负荷并网审计报告（律所整理，本轮未找到原文）、12/17 德州公用事业委员会开会／1/12 立法会期开始、1/19 新州长就职／2月 Q4财报",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 122.65,
-    "asOf": "2026-11-27",
+    "value": 129.05,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $122.65（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $129.05（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [
     {
@@ -59,6 +59,22 @@
   ],
   "keyItems": [
     {
+      "date": "2026-12-02",
+      "title": "与Diamondback、Helix合资为西德州AI数据中心供电，与一家前沿AI实验室签15年购电协议",
+      "summary": "公司新闻稿：第一期486 MW，以模块化燃气发电加储能为主，先孤岛运行，以后可能并网最多800 MW（最早2029年）；Vistra与一家未具名的“前沿AI实验室”签了15年购电协议（第一期最终协议已签）。合作方预计第一期投资约23亿美元，目标2027年四季度商业运行、2028年二季度前爬坡完成；时间取决于ERCOT的Batch Zero研究流程等条件。没有披露持股比例。",
+      "url": "https://finviz.com/news/429014/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas",
+      "sourceType": "official",
+      "source": "Vistra新闻稿（PR Newswire，经Finviz转载）"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "ERCOT董事会材料：自带发电的共址大负荷（Batch Zero）29个、峰值合计约18.3 GW",
+      "summary": "ERCOT 12/7-8董事会的讨论材料（并网与电网分析更新）：Batch Zero中自带发电的共址大负荷共29个，峰值需求合计约18.3 GW；“Batch 1+”的受理和研究流程目标是2027年初。材料没有提12/10的审计报告，本轮没有找到那份审计的原文。",
+      "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
+      "sourceType": "official",
+      "source": "ERCOT"
+    },
+    {
       "date": "2026-11-09",
       "title": "媒体（AI辅助写作）对电话会的转述：ERCOT负荷增速预期下调",
       "summary": "Earnings Whispers（Finviz刊载，文章自称AI辅助写作，不是电话会文字稿）称：管理层把ERCOT负荷增速预期从“至少5-6%”降到4-6%，近期接入变慢，2028年ERCOT头寸对冲较少；Helix的资本投放推到2027年；州长换届、暂停数据中心的讨论、ERCOT审计和许可暂停被列为新的不确定性。以上都是文章的转述，公司新闻稿和8-K里没有，没有找到公司公布的文字稿。",
@@ -84,6 +100,11 @@
     }
   ],
   "rationale": [
+    {
+      "label": "12/6更新",
+      "date": "2026-12-06",
+      "text": "不改价格和态度，只记事实。12/4收$129.05，比击球价$150低约14%。12/2公司宣布与Diamondback、Helix合资为西德州AI数据中心供电：第一期486 MW、与一家前沿AI实验室签15年购电协议、目标2027年四季度投运。这是“德州政策未明”背景下的一个具体答案：先孤岛运行、自带燃气发电，绕开了并网排队，但也说明新增负荷要走ERCOT的Batch Zero流程（ERCOT材料：自带发电的共址大负荷29个、约18.3 GW）。没有披露Vistra的持股比例和投资额，所以算不出对每股盈利的贡献，不改价。态度“只建首批”不变：德州立法会期（1/12起）和新州长（1/19就职）对数据中心的态度仍是最大的变量。日历里的“12/10 ERCOT大负荷并网审计报告”本轮没有找到原文，改为“待核实”。"
+    },
     {
       "label": "11/29确认",
       "date": "2026-11-29",
@@ -111,6 +132,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-02",
+      "title": "与Diamondback、Helix合资为西德州AI数据中心供电，与一家前沿AI实验室签15年购电协议",
+      "summary": "公司新闻稿：第一期486 MW，以模块化燃气发电加储能为主，先孤岛运行，以后可能并网最多800 MW（最早2029年）；Vistra与一家未具名的“前沿AI实验室”签了15年购电协议（第一期最终协议已签）。合作方预计第一期投资约23亿美元，目标2027年四季度商业运行、2028年二季度前爬坡完成；时间取决于ERCOT的Batch Zero研究流程等条件。没有披露持股比例。",
+      "url": "https://finviz.com/news/429014/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "ERCOT董事会材料：自带发电的共址大负荷（Batch Zero）29个、峰值合计约18.3 GW",
+      "summary": "ERCOT 12/7-8董事会的讨论材料（并网与电网分析更新）：Batch Zero中自带发电的共址大负荷共29个，峰值需求合计约18.3 GW；“Batch 1+”的受理和研究流程目标是2027年初。材料没有提12/10的审计报告，本轮没有找到那份审计的原文。",
+      "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf"
+    },
     {
       "date": "2026-11-06",
       "title": "Q3 EBITDA +50%，给出2027指引",

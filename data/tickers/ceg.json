@@ -11,13 +11,13 @@
   },
   "strikeNote": "$230≈18倍2026指引中值EPS $12.65；11/20收$237.41，高约3%。政治风险折价后不上调",
   "events": "2月 Q4财报与2027指引／FERC共址规则(2027H1)／Crane机组2027下半年重启（Calpine并购要求的PJM剥离11/25已完成）",
-  "contentUpdatedOn": "2026-11-28",
+  "contentUpdatedOn": "2026-12-06",
   "lastPrice": {
-    "value": 238.1,
-    "asOf": "2026-11-27",
+    "value": 248.05,
+    "asOf": "2026-12-04",
     "approx": false,
-    "quote": "11/27 收盘价 $238.1（感恩节次日半日交易；本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-11-28 读取）",
-    "recordedOn": "2026-11-28"
+    "quote": "12/4（周五）收盘价 $248.05（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
+    "recordedOn": "2026-12-06"
   },
   "priceChanges": [],
   "keyItems": [
