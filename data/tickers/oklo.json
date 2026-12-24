@@ -6,18 +6,18 @@
   "exitPrice": 70,
   "exitLogic": "option",
   "stance": {
-    "label": "接近击球区·期权仓位",
+    "label": "观察·期权仓位",
     "group": "speculative"
   },
   "strikeNote": "$14-18（期权费合理区）：每股现金及有价证券约$16.0；$18≈现金的1.12倍。11/20收$19.85",
   "events": "未来12个月：Aurora-INL主设备安装／2027：首批同位素交付",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 19.76,
-    "asOf": "2026-12-04",
+    "value": 20.72,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $19.76（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $20.72（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
@@ -55,6 +55,11 @@
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格；态度从“接近击球区·期权仓位”改为“观察·期权仓位”。12/24收$20.72，较12/4 +4.9%，比击球价$18高约15.1%。首个Aurora的时间：媒体称管理层承认调试和启动可能延到2029年，公司没有正式宣布新日期；等Q4财报核对。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",

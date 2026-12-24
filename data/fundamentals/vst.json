@@ -3,7 +3,7 @@
   "xbrl": {
     "cik": 1692819
   },
-  "checkedOn": "2026-11-22",
+  "checkedOn": "2026-12-24",
   "currency": "USD",
   "periods": {
     "fy": {
@@ -647,6 +647,26 @@
       "checkedOn": "2026-11-22",
       "title": "Vistra 2026 年委托书",
       "filed": "2026-03-18"
+    },
+    {
+      "id": "vst-8k-amazon",
+      "origin": "document",
+      "form": "8-K",
+      "period": "2026-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "checkedOn": "2026-12-24",
+      "title": "Vistra 与亚马逊 Beaver Valley 协议 8-K",
+      "filed": "2026-12-21"
+    },
+    {
+      "id": "vst-8k-pjm",
+      "origin": "document",
+      "form": "8-K",
+      "period": "PJM 2029/2030 年度",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+      "checkedOn": "2026-12-24",
+      "title": "Vistra PJM 容量拍卖结果 8-K",
+      "filed": "2026-12-22"
     }
   ],
   "gaps": [
@@ -761,6 +781,16 @@
       "label": "新签长约",
       "text": "微软：405MW Pulaski 光伏电站购电协议（期限未写）；New Era Energy and Digital：Odessa 燃气联合循环电厂 20 年、207MW。定价依据里提到的 Meta、AWS 核电长约不在这份新闻稿里，本轮没有重新打开原文。",
       "src": "vst-pr-q3-2026"
+    },
+    {
+      "label": "亚马逊 Beaver Valley 长约",
+      "text": "20 年、1,872 MW 核电，2027-01-01 开始，2029-01-01 前满量；没有披露价格。",
+      "src": "vst-8k-amazon"
+    },
+    {
+      "label": "PJM 容量拍卖",
+      "text": "2029/2030 年度中标约 12,529 MW，$337.83/MW-day。",
+      "src": "vst-8k-pjm"
     }
   ],
   "checkpoints": [

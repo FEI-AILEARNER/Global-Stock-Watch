@@ -11,16 +11,24 @@
   },
   "strikeNote": "$70-75是上沿；<$68为击球。11/20收$58.00，落在“2027E EPS $2.25×25-30倍＝$56-68”这段的下沿",
   "events": "2月 Q4财报与2027指引／西屋新订单",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 66.05,
-    "asOf": "2026-12-04",
+    "value": 67.65,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $66.05（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $67.65（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-08",
+      "title": "媒体：西屋获批向沙特提出两台AP1000（约2.3 GW）的方案",
+      "summary": "ad-hoc-news：美沙核能合作协定仍在国会审查，没有投标和定标日期。Cameco持有西屋49%。",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/cameco-stock-westinghouse-approves-2-3-gw-saudi-nuclear-offer/70658485",
+      "sourceType": "media",
+      "source": "ad-hoc-news"
+    },
     {
       "date": "2026-11-19",
       "title": "西屋：新建AP1000项目里流向西屋的支出占比预期上调到40-45%",
@@ -64,6 +72,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-08",
+      "title": "媒体：西屋获批向沙特提出两台AP1000（约2.3 GW）的方案",
+      "summary": "ad-hoc-news：美沙核能合作协定仍在国会审查，没有投标和定标日期。Cameco持有西屋49%。",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/cameco-stock-westinghouse-approves-2-3-gw-saudi-nuclear-offer/70658485"
+    },
     {
       "date": "2026-11-05",
       "title": "Q3营收与EPS双双不及预期",

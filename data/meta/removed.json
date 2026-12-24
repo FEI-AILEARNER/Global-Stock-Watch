@@ -1,5 +1,12 @@
 [
   {
+    "name": "IRDM",
+    "company": "Iridium Communications",
+    "removedOn": "2026-12-24",
+    "reason": "12/17被Rocket Lab收购完成（每股$27现金加0.4股RKLB），股票停牌退市，已无可追踪的价格；最后报价12/16 $48.46",
+    "source": "SEC 文件（Iridium 8-K，2026-12-17）https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+  },
+  {
     "name": "ASTS",
     "company": "AST SpaceMobile",
     "removedOn": "2026-11-21",

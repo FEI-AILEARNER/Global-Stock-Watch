@@ -6,21 +6,29 @@
   "exitPrice": 280,
   "exitLogic": "cyclical",
   "stance": {
-    "label": "已低于击球价·先定信念",
+    "label": "接近击球区·先定信念",
     "group": "wait"
   },
-  "strikeNote": "加密寒冬<$100；11/20收$101.97，只差2%。出手前先回答：是否相信订阅与服务收入（占净营收约49%）能穿越寒冬",
-  "events": "高管减持窗口（11/16起、12/7起、1/4起）／2月 Q4财报",
-  "contentUpdatedOn": "2026-12-06",
+  "strikeNote": "加密寒冬<$100。出手前先回答：是否相信订阅与服务收入（占净营收约49%）能穿越寒冬",
+  "events": "高管减持窗口（1/4起）／1/19 剩余比特币的后量子迁移目标日／2月 Q4财报",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 91.32,
-    "asOf": "2026-12-04",
+    "value": 101.72,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $91.32（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $101.72（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-22",
+      "title": "KBW下调评级；比特币约$4.5万；公司称92%的比特币已能抵御量子攻击",
+      "summary": "Crypto Times：COIN 12/22盘中$93.20，52周低点$84.70。首席安全官说全部资产中76%达到同一标准，目标2/28前85%，剩余比特币1/19前迁移完。12/24比特币约$48,179，较一个月前-21%（Fortune）。",
+      "url": "https://www.cryptotimes.io/2026/12/22/coin-stock-falls-3-75-as-kbw-downgrades-coinbase-to-market-perform/",
+      "sourceType": "media",
+      "source": "Crypto Times"
+    },
     {
       "date": "2026-12-03",
       "title": "比特币大跌、美债收益率破5%，COIN盘前跌约11%；CEO内部宣布“Code Red”加速后量子防护",
@@ -60,17 +68,14 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html",
       "sourceType": "media",
       "source": "路透（Yahoo Finance 转载）"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "CEO、一名董事和总裁的10b5-1减持计划：合计约1,359万股；董事Ehrsam的窗口12/7开启",
-      "summary": "CoinGape据公司10-Q（已与10-Q原文核对过）：CEO Armstrong最多817万股，窗口2026/11/16至2027/10/22；董事Ehrsam最多387万股（9/4采纳，由信托持有的B类股转换），窗口2026/12/7至2027/6/7；总裁兼COO Choi最多156万股，窗口2027/1/4至2027/12/31。每份计划设有未披露的卖出价门槛，是否触发未知。",
-      "url": "https://coingape.com/coinbase-executives-file-plans-to-sell-up-to-13-6-million-coin-shares-worth-2-2b/",
-      "sourceType": "media",
-      "source": "CoinGape（据公司 10-Q）"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$100、退出价$280维持；态度改为“接近击球区·先定信念”。**12/24收$101.72，较12/4 +11.4%，比击球价$100高约1.7%。比特币约$48,179，一个月-21%（Fortune），52周低点$84.70是本轮寒冬里出现的。公司说92%的比特币已能抵御量子攻击，12/6记下的密码安全风险在托管这一端有了可核对的进度，但比特币网络本身的问题不由它决定。Q4的持币重估大概率为负（笔记推断），2月财报前盈利口径不重算。“先定信念”的要求不变。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -93,6 +98,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-22",
+      "title": "KBW下调评级；比特币约$4.5万；公司称92%的比特币已能抵御量子攻击",
+      "summary": "Crypto Times：COIN 12/22盘中$93.20，52周低点$84.70。首席安全官说全部资产中76%达到同一标准，目标2/28前85%，剩余比特币1/19前迁移完。12/24比特币约$48,179，较一个月前-21%（Fortune）。",
+      "url": "https://www.cryptotimes.io/2026/12/22/coin-stock-falls-3-75-as-kbw-downgrades-coinbase-to-market-perform/"
+    },
     {
       "date": "2026-12-03",
       "title": "比特币大跌、美债收益率破5%，COIN盘前跌约11%；CEO内部宣布“Code Red”加速后量子防护",

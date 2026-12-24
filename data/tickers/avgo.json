@@ -6,21 +6,45 @@
   "exitPrice": 700,
   "exitLogic": "compounder",
   "stance": {
-    "label": "已低于击球价·等12/9财报",
+    "label": "观察·财报条件已兑现，等回落",
     "group": "watch"
   },
-  "strikeNote": "$340；11/20收$304.41已低于击球价约10%。12/9财报前不抢，财报确认FY2027 AI营收指引和两家大客户的付款能力后再分批",
-  "events": "★12/9（周三）盘后：Q4与FY2026财报，美东17:00电话会（公司11/9公告，11/28重新核对）",
-  "contentUpdatedOn": "2026-12-06",
+  "strikeNote": "$340≈21.7倍年化Q4非GAAP EPS $15.64；12/9财报已确认FY2027 AI营收展望（$1,250亿），但残值担保预计增到约$500亿，不上调",
+  "events": "3月 FQ1财报（日期公司未公告）：残值担保余额、毛利率是否守住71%、AI营收$260亿指引",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 317.18,
-    "asOf": "2026-12-04",
+    "value": 398.38,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $317.18（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $398.38（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-21",
+      "title": "股价回到$400上方，媒体归因于Anthropic、谷歌的大单",
+      "summary": "FX Leaders：12/21站上$400，延续两周反弹。文中称美国银行、黑石、花旗、摩根士丹利参与的$630亿融资载体购买博通硬件再租给Anthropic，博通对10月那笔交易的担保上限$430亿。金额为媒体说法，本轮没有在公司文件里核对。披露：Anthropic是我的开发方。",
+      "url": "https://www.fxleaders.com/news/2026/12/21/broadcoms-major-anthropic-google-deals-and-custom-chips-send-avgo-above-400/",
+      "sourceType": "media",
+      "source": "FX Leaders"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Q4 FY2026财报：营收$354.4亿(+97%)，AI半导体$223亿(+245%)；FQ1指引营收约$387亿、AI $260亿",
+      "summary": "公司新闻稿：Q4 GAAP净利润$157.2亿、非GAAP EPS $3.91，自由现金流$133.4亿；全年营收$1,065亿、自由现金流$452.8亿、非GAAP EPS $11.72。季度股息$0.65提到$0.72。FQ1非GAAP营业利润率约66%。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Broadcom 8-K 附件99）"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "电话会：FY2027 AI营收展望从$1,150亿上调到$1,250亿；为两家客户做的设备残值担保预计从$15亿增到约$500亿",
+      "summary": "电话会文字稿：残值担保敞口11/1为$15亿，预计FY2027年底约$500亿，另有有限的直接贷款和租赁；Anthropic被点名为其中一家。FQ1毛利率约71%（Q4为73%），管理层说AI芯片和内存占比上升会继续压毛利率；晶圆、内存、基板供应偏紧。披露：Anthropic是我的开发方。",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811",
+      "sourceType": "media",
+      "source": "Investing.com（电话会文字稿）"
+    },
     {
       "date": "2026-12-04",
       "title": "公司投资者关系页：Q4 FY2026财报电话会仍为12/9美东17:00",
@@ -44,25 +68,14 @@
       "url": "https://www.tikr.com/blog/broadcom-sinks-7-as-rothschild-redburn-downgrade-slashes-target-to-398-unlikely-to-occur-quickly",
       "sourceType": "media",
       "source": "TIKR（转述 Rothschild & Co Redburn）"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "定于12月9日盘后公布Q4和FY2026财报",
-      "summary": "公司公告：12月9日（周三）美东17:00、美股收盘后发布并召开电话会。这是击球区说明里写的“财报前不抢”的那个日期。",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
-      "sourceType": "official",
-      "source": "Broadcom 投资者关系新闻稿"
-    },
-    {
-      "date": "2026-09-02",
-      "title": "Q3 FY26财报：营收$296亿(+86%)，AI半导体$167亿(+221%)",
-      "summary": "非GAAP EPS $3.32（+96%），自由现金流$137亿、占营收46%。Q4指引：营收约$348亿（+93%）、AI半导体$217亿（+236%）、非GAAP经营利润率约66%。当季没有回购。12/9的财报就是拿这组指引来对。",
-      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial",
-      "sourceType": "official",
-      "source": "Broadcom 投资者关系：财报新闻稿"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$340、退出价$700维持；态度改为“观察·财报条件已兑现，等回落”。**12/24收$398.38，较12/4 +25.6%，比击球价$340高约17.2%。11/21写的两个条件，这次各有答案：①FY2027 AI营收展望从$1,150亿上调到$1,250亿，兑现；②信用敞口变大，不是变小：为两家客户做的设备残值担保预计从$15亿增到FY2027年底约$500亿（电话会）。按年化Q4非GAAP EPS（$3.91×4＝$15.64），$340约21.7倍、现价约25.5倍；11/21时$340约25.6倍。**为什么不上调：**如果沿用当时的倍数，击球价会到约$400，但多出来的增长有一部分是自己担保出来的，毛利率也在降（73%→FQ1约71%），所以把盈利上修留作安全边际。**代价是可能等不到**，这一点在11/19的自我校正里已经付过学费。下一个要看的：FQ1财报的担保余额、毛利率是否守住71%。披露：Anthropic是AVGO的AI客户，AVGO对Anthropic有担保和放贷安排；Anthropic是我的开发方。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -85,6 +98,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "title": "股价回到$400上方，媒体归因于Anthropic、谷歌的大单",
+      "summary": "FX Leaders：12/21站上$400，延续两周反弹。文中称美国银行、黑石、花旗、摩根士丹利参与的$630亿融资载体购买博通硬件再租给Anthropic，博通对10月那笔交易的担保上限$430亿。金额为媒体说法，本轮没有在公司文件里核对。披露：Anthropic是我的开发方。",
+      "url": "https://www.fxleaders.com/news/2026/12/21/broadcoms-major-anthropic-google-deals-and-custom-chips-send-avgo-above-400/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Q4 FY2026财报：营收$354.4亿(+97%)，AI半导体$223亿(+245%)；FQ1指引营收约$387亿、AI $260亿",
+      "summary": "公司新闻稿：Q4 GAAP净利润$157.2亿、非GAAP EPS $3.91，自由现金流$133.4亿；全年营收$1,065亿、自由现金流$452.8亿、非GAAP EPS $11.72。季度股息$0.65提到$0.72。FQ1非GAAP营业利润率约66%。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "电话会：FY2027 AI营收展望从$1,150亿上调到$1,250亿；为两家客户做的设备残值担保预计从$15亿增到约$500亿",
+      "summary": "电话会文字稿：残值担保敞口11/1为$15亿，预计FY2027年底约$500亿，另有有限的直接贷款和租赁；Anthropic被点名为其中一家。FQ1毛利率约71%（Q4为73%），管理层说AI芯片和内存占比上升会继续压毛利率；晶圆、内存、基板供应偏紧。披露：Anthropic是我的开发方。",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811"
+    },
     {
       "date": "2026-12-04",
       "title": "公司投资者关系页：Q4 FY2026财报电话会仍为12/9美东17:00",

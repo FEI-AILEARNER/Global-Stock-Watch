@@ -6,21 +6,37 @@
   "exitPrice": 40,
   "exitLogic": "option",
   "stance": {
-    "label": "已低于击球价·投机小仓",
+    "label": "接近击球区·投机小仓",
     "group": "speculative"
   },
   "strikeNote": "$8-10：（现金及投资$18.1亿＋DOE对Long Mott的分摊约$21.5亿）÷约4.07亿股≈$9.7。11/20收$8.79",
-  "events": "2027：Dow对Long Mott的初步投资决定／TX-1燃料厂设备安装／英国哈特尔浦项目与政府的融资谈判（12/3进入先进核能项目管线，非资金承诺）",
-  "contentUpdatedOn": "2026-12-06",
+  "events": "2027：Dow对Long Mott的初步投资决定／TX-1燃料厂设备安装／Beaver Valley可行性评估／Cascade建造许可申请（两部分相隔不超过六个月）／英国哈特尔浦项目的融资谈判",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 8.53,
-    "asOf": "2026-12-04",
+    "value": 10.75,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $8.53（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $10.75（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-21",
+      "title": "与Vistra签联合开发协议：在Beaver Valley评估12台Xe-100、960 MW，亚马逊出开发资金",
+      "summary": "Vistra 8-K：协议只覆盖可行性和开发工作。POWER杂志：双方最终投资决定取决于成本、进度、设计就绪和商业条款；没有给投运时间、融资安排和价格。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Vistra 8-K）"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "美国核管会准许Cascade项目分两部分提交建造许可申请",
+      "summary": "联邦公报：Energy Northwest的Cascade项目可先交环境报告，六个月内再交安全分析；这不是建造批准，也不降低实质要求。",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption",
+      "sourceType": "official",
+      "source": "联邦公报（NRC）"
+    },
     {
       "date": "2026-12-03",
       "title": "英国政府原则上认可X-energy与Centrica的哈特尔浦项目，首个进入“先进核能项目管线”",
@@ -52,17 +68,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0002088896/000119312526456633/xe-ex99_1.htm",
       "sourceType": "official",
       "source": "SEC 文件（8-K 附件）：Q3 财报新闻稿"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "NRC向Dow的Long Mott项目发出建造许可（四台Xe-100，共320MWe）",
-      "summary": "美国核学会：许可来得“比预期早”（X-energy CEO的说法），在NRC 18个月的审查目标之内，没有说提前了多少；是先进堆里程碑。文章同时写明，许可不等于开工——Dow的初步投资决定预计在2027年，商运预计在2030年代初；文章说项目已获能源部约$21.5亿的成本分摊（这个数字与招股书写的“最多报销$12亿”不一致，见估值区块的说明）。按“里程碑兑现即减持”的纪律，许可落地本身是兑现日而不是买入理由。",
-      "url": "https://www.ans.org/news/article-8573/nrc-issues-construction-permit-for-dowxenergy-long-mott-project/",
-      "sourceType": "media",
-      "source": "美国核学会 Nuclear Newswire"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格；态度从“已低于击球价·投机小仓”改为“接近击球区·投机小仓”。12/24收$10.75，较12/4 +26.0%，比击球价$10高约7.5%。12/21与Vistra、亚马逊评估在Beaver Valley建12台（960 MW），开发资金由亚马逊出；核管会准许Cascade项目分两步递交申请。两条都增加潜在部署地点，都不是订单，也没有投资决定。现价回到击球价上方，不追。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -85,6 +98,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "title": "与Vistra签联合开发协议：在Beaver Valley评估12台Xe-100、960 MW，亚马逊出开发资金",
+      "summary": "Vistra 8-K：协议只覆盖可行性和开发工作。POWER杂志：双方最终投资决定取决于成本、进度、设计就绪和商业条款；没有给投运时间、融资安排和价格。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "美国核管会准许Cascade项目分两部分提交建造许可申请",
+      "summary": "联邦公报：Energy Northwest的Cascade项目可先交环境报告，六个月内再交安全分析；这不是建造批准，也不降低实质要求。",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25885/energy-northwest-new-nuclear-llc-cascade-advanced-energy-generating-station-exemption"
+    },
     {
       "date": "2026-12-03",
       "title": "英国政府原则上认可X-energy与Centrica的哈特尔浦项目，首个进入“先进核能项目管线”",

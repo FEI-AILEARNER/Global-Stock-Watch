@@ -1,53 +1,17 @@
 {
-  "asOf": "2026-12-06",
-  "source": "Agent 4，2026-12-06 更新（在 11/28 日历的基础上增删）",
+  "asOf": "2026-12-24",
+  "source": "Agent 4，2026-12-24 更新（在 12/6 日历的基础上增删）",
   "items": [
     {
-      "text": "12/7 Centrus投资者日（Piketon）",
-      "tickers": [
-        "LEU"
-      ]
-    },
-    {
-      "text": "12/8 SpaceX锁定期解禁（媒体说法，股数说法不一，未在招股书核对）；12/8 AMAT高管在Wells Fargo会议发言",
-      "tickers": [
-        "SPCX",
-        "AMAT"
-      ]
-    },
-    {
-      "text": "12/8-9 FOMC（12/9公布，附经济预测）；媒体称市场主流预期加息25bp",
+      "text": "12/25 美股休市；12/28 恢复交易",
       "tickers": []
     },
     {
-      "text": "12/9前后 NVDA Q3 10-Q（12/4 NT 10-Q：在延期期限内提交，公司未给日期；“12/9”是媒体说法）",
+      "text": "随时：特朗普签署《出口管制现代化法案》（12/24说会签署）；生效后90天内出设备清单、150天内实施",
       "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "text": "12/9 盘后 AVGO Q4与FY2026财报（电话会美东17:00，公司IR页12/6核对）",
-      "tickers": [
-        "AVGO"
-      ]
-    },
-    {
-      "text": "12/10 TSM 11月营收；11月CPI。ERCOT大负荷并网审计报告（律所整理，本轮未找到原文）；12/17 德州公用事业委员会开会",
-      "tickers": [
-        "TSM",
-        "VST"
-      ]
-    },
-    {
-      "text": "12/17 盘后 MU FQ1财报（公司11/19公告）",
-      "tickers": [
-        "MU"
-      ]
-    },
-    {
-      "text": "12/23 NVDA股息支付（$0.25）",
-      "tickers": [
-        "NVDA"
+        "AMAT",
+        "NVDA",
+        "TSM"
       ]
     },
     {
@@ -57,61 +21,91 @@
       ]
     },
     {
-      "text": "随时：SpaceX与特斯拉特别委员会对合并的结论（特斯拉董事长12/3：尚未达成协议、不能保证会达成）",
-      "tickers": [
-        "SPCX",
-        "TSLA"
-      ]
-    },
-    {
-      "text": "1月 RKLB Neutron贮箱水压／低温鉴定",
-      "tickers": [
-        "RKLB",
-        "IRDM"
-      ]
-    },
-    {
-      "text": "1月初 TSLA Q4交付量",
+      "text": "1月初 TSLA Q4交付量（媒体：1/2或1/4）",
       "tickers": [
         "TSLA"
       ]
     },
     {
-      "text": "1/12 德州立法会期开始；1/19 新州长就职",
-      "tickers": [
-        "VST"
-      ]
-    },
-    {
-      "text": "1月中 TSM Q4季报与2027资本开支",
+      "text": "1/8 TSM 12月营收；1月中 Q4季报与2027资本开支",
       "tickers": [
         "TSM"
       ]
     },
     {
-      "text": "1月下旬 GEV财报与2027指引",
+      "text": "1/12 德州立法会期开始；1/19 新州长就职（主张暂停数据中心建设）；1月 公用事业委员会恢复分批审批大负荷",
       "tickers": [
-        "GEV"
+        "VST"
       ]
     },
     {
-      "text": "2月初 GOOGL Q4财报与2027资本开支指引",
+      "text": "1月 RKLB Neutron贮箱水压／低温鉴定",
+      "tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "text": "1/19 Coinbase剩余比特币的后量子迁移目标日（公司说法，媒体转述）",
+      "tickers": [
+        "COIN"
+      ]
+    },
+    {
+      "text": "1月 FOMC（媒体：市场大体计入再加息25bp；日期本轮未核对）",
+      "tickers": []
+    },
+    {
+      "text": "1月下旬 GEV、IBM、SKHY、TSLA、SPCX财报（日期公司未公告）；SPCX财报后第二个交易日延长锁定解禁20%（媒体整理）",
+      "tickers": [
+        "GEV",
+        "IBM",
+        "SKHY",
+        "TSLA",
+        "SPCX"
+      ]
+    },
+    {
+      "text": "2月初 GOOGL Q4财报与2027资本开支指引（媒体：2/3）",
       "tickers": [
         "GOOGL"
       ]
     },
     {
-      "text": "2月 NVDA财报",
+      "text": "2月中 AMAT FQ1财报；CCJ 2027指引",
+      "tickers": [
+        "AMAT",
+        "CCJ"
+      ]
+    },
+    {
+      "text": "2月 NVDA财报；其后10-K里新的内控审计意见",
       "tickers": [
         "NVDA"
       ]
     },
     {
-      "text": "随时：NVDA独立委员会结论、台湾受管制产品出货复核；FCC对RKLB–IRDM的裁定；ENTRA1–TVA购电协议；英国与X-energy／Centrica哈特尔浦项目的融资谈判",
+      "text": "2月 RKLB Q4财报：首次含Iridium的指引、债务和股数",
+      "tickers": [
+        "RKLB"
+      ]
+    },
+    {
+      "text": "3月 AVGO FQ1、MU FQ2财报（日期公司未公告）",
+      "tickers": [
+        "AVGO",
+        "MU"
+      ]
+    },
+    {
+      "text": "3/18 SPCX延长锁定再解禁10%（媒体整理）；6/12 马斯克股份锁定到期",
+      "tickers": [
+        "SPCX"
+      ]
+    },
+    {
+      "text": "随时：NVDA独立委员会结论、台湾交付复核；ENTRA1–TVA购电协议；X-energy在哈特尔浦和Beaver Valley的下一步",
       "tickers": [
         "NVDA",
-        "RKLB",
-        "IRDM",
         "SMR",
         "XE"
       ]

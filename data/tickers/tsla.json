@@ -10,17 +10,33 @@
     "group": "wait"
   },
   "strikeNote": "$230-260；<$200击球。11/20收$345.82，仍比$260高约33%",
-  "events": "特别委员会对与SpaceX合并的结论（Denholm 12/3：尚未达成协议、不能保证会达成；媒体称目标圣诞节前或年底谈定）／1月初 Q4交付量／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-12-06",
+  "events": "1月初 Q4交付量／1月下旬 Q4财报／NHTSA对Cybercab的合规调查",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 410.65,
-    "asOf": "2026-12-04",
+    "value": 393.52,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $410.65（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $393.52（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-24",
+      "title": "马斯克称首辆Cybercab交付外部客户；Q4交付量市场预期约47.7万辆",
+      "summary": "TradingKey：售价$29,990加每月$299订阅，只卖给选定买家，NHTSA仍在查是否符合联邦安全标准。各家对Q4交付量的估计在48.3万到49.5万之间；去年Q4为41.8万辆。",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262360337-tesla-stock-after-first-cybercab-delivery-tsla-405-48-resistance-382-32-pivot-q4-deliveries-estimates-record-year-december-24-2026-tradingkey",
+      "sourceType": "media",
+      "source": "TradingKey"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "8-K：与SpaceX的合并谈判终止，特别委员会解散",
+      "summary": "公司原文：双方特别委员会没能就条款（包括估值）达成一致。当天盘前TSLA跌约8%（StockTitan）。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Tesla 8-K）"
+    },
     {
       "date": "2026-12-03",
       "title": "年度股东大会表决结果：三名董事当选，Denholm反对票约7.1亿股",
@@ -52,25 +68,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000110465926131169/tm267596d17_defa14a.htm",
       "sourceType": "official",
       "source": "SEC 文件（DEFA14A，补充代理材料）"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "马斯克：Cybertruck将在2027年年中前后停产，为Cybercab腾产能",
-      "summary": "美联社：马斯克在社交媒体上宣布得州工厂的Cybertruck生产“明年年中前后”逐步结束；该工厂是唯一生产地。Kelley Blue Book估计Cybertruck销量2025年比2024年降48%，2026年前九个月再降28%。准确说是宣布了停产时间，尚未停产。",
-      "url": "https://www.wcax.com/2026/11/06/production-teslas-cybertruck-will-wind-down-heres-why/?outputType=amp",
-      "sourceType": "media",
-      "source": "美联社（WCAX 转载）"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "特斯拉和SpaceX在季报里确认成立特别委员会探讨合并；特斯拉持有约$29亿SpaceX股票",
-      "summary": "Stocktwits据两家公司的季度报告：委员会由独立董事组成，没有谈定任何条款；马斯克在SpaceX 10/20电话会上说自己是利益冲突方、不参与委员会讨论。特斯拉3月投约$20亿买SpaceX普通股，9月底公允价值$29亿；Q3对SpaceX销售$2.21亿，应收$7.29亿（这几项11/22已在10-Q核对）。",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-boards-confirm-special-committees-on-potential-combination-as-megapack-deals-and-terafab-plans-deepen-ties/cZxwF7cRBDj",
-      "sourceType": "media",
-      "source": "Stocktwits（据公司季度报告）"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格和态度。12/24收$393.52，较12/4 -4.2%，比击球价$260高约51.4%。12/7与SpaceX的合并谈判因估值终止（公司8-K），**定价依据里“合并条款对特斯拉股东有利”这条上行路径没有了**，剩下的只有无人监督FSD和Cybercab。首辆Cybercab交付外部客户是进展，但只卖给选定买家，监管仍在查合规。下一个要看的：1月初Q4交付量（市场预期约47.7万辆，媒体）。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -98,6 +103,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-24",
+      "title": "马斯克称首辆Cybercab交付外部客户；Q4交付量市场预期约47.7万辆",
+      "summary": "TradingKey：售价$29,990加每月$299订阅，只卖给选定买家，NHTSA仍在查是否符合联邦安全标准。各家对Q4交付量的估计在48.3万到49.5万之间；去年Q4为41.8万辆。",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262360337-tesla-stock-after-first-cybercab-delivery-tsla-405-48-resistance-382-32-pivot-q4-deliveries-estimates-record-year-december-24-2026-tradingkey"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "8-K：与SpaceX的合并谈判终止，特别委员会解散",
+      "summary": "公司原文：双方特别委员会没能就条款（包括估值）达成一致。当天盘前TSLA跌约8%（StockTitan）。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+    },
     {
       "date": "2026-12-03",
       "title": "年度股东大会表决结果：三名董事当选，Denholm反对票约7.1亿股",
