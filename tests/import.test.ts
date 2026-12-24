@@ -50,13 +50,14 @@ test('导入：30 个标的、6 个板块，与原表一致', () => {
 
 test('2026-11-21 更新后：25 个标的，移除的 5 家不在清单里、记在已移除里', () => {
   if (data.site.contentUpdatedOn === baseline) return;
-  assert.equal(data.tickers.length, 25);
+  // 2026-12-24：IRDM 被收购退市，移出清单，剩 24 个。
+  assert.equal(data.tickers.length, data.site.contentUpdatedOn >= '2026-12-24' ? 24 : 25);
   for (const code of ['ASTS', 'KTOS', 'TLN', 'VRT', 'ETN']) {
     assert.ok(!data.tickers.some((t) => t.ticker === code), `${code} 应已移除`);
     const r = data.removed.find((x) => x.name === code);
     assert.ok(r && r.removedOn === '2026-11-21' && r.reason === 'Fei 决定移除', `${code} 的移除记录`);
   }
-  assert.equal(imported.length, 25);
+  assert.equal(imported.length, data.site.contentUpdatedOn >= '2026-12-24' ? 24 : 25);
 });
 
 test('导入：每个标的的击球价、退出价、板块、公司名与原表一致', () => {

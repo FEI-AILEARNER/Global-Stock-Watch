@@ -4,7 +4,7 @@
     "cik": 1819994,
     "manualPeriods": []
   },
-  "checkedOn": "2026-11-22",
+  "checkedOn": "2026-12-24",
   "currency": "USD",
   "periods": {
     "fy": {
@@ -577,6 +577,11 @@
         "label": "ATM 增发和可转债",
         "text": "2026 前三季 ATM 增发募得 $39.12亿（发行费用 $3,670万），新闻稿说收购 Iridium 的资金已通过 ATM 备齐。可转债从 2025 年底的 $1.524亿 降到 $130万（大部分已转股或回购），Q3 有 $2,730万 债务清偿损失。",
         "src": "rklb-pr-q3-2026"
+      },
+      {
+        "label": "收购 Iridium 增发",
+        "text": "12/17 完成：每股 Iridium 换 $27 现金加 0.4 股 RKLB。上面的股数是 11/4 的，不含这次增发，所以市值偏低；财务数字也还没有并入 Iridium。",
+        "src": "irdm-8k-close"
       }
     ]
   },
@@ -640,10 +645,31 @@
       "checkedOn": "2026-11-22",
       "title": "Rocket Lab 2026 年委托书",
       "filed": "2026-04-06"
+    },
+    {
+      "id": "rklb-pr-viasat",
+      "origin": "document",
+      "form": "新闻稿",
+      "period": "2026-12-14",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html",
+      "checkedOn": "2026-12-24",
+      "title": "Rocket Lab 获 Viasat 合同",
+      "filed": "2026-12-14"
+    },
+    {
+      "id": "irdm-8k-close",
+      "origin": "document",
+      "form": "8-K（Iridium）",
+      "period": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm",
+      "checkedOn": "2026-12-24",
+      "title": "Iridium 合并完成 8-K",
+      "filed": "2026-12-17"
     }
   ],
   "gaps": [
-    "积压中一年内能确认的比例"
+    "积压中一年内能确认的比例",
+    "合并 Iridium 后的股数、债务和备考营收（等 2 月财报或备考 8-K/A）"
   ],
   "checkpoints": [
     {
@@ -693,6 +719,18 @@
         "manual": true,
         "src": "rklb-pr-q3-2026",
         "period": "截至 2026-09-30"
+      }
+    },
+    {
+      "label": "Viasat 合同（Q3 之后）",
+      "text": "为 Equatys 建 160 个卫星平台，$5.91亿；选择权约 $10亿。不在上面的 9 月底积压里。",
+      "src": "rklb-pr-viasat",
+      "figure": {
+        "value": 591000000,
+        "unit": "USD",
+        "manual": true,
+        "src": "rklb-pr-viasat",
+        "period": "2026-12-14 宣布"
       }
     }
   ],

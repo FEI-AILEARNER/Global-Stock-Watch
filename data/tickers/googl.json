@@ -11,13 +11,13 @@
   },
   "strikeNote": "$280-300 是击球区上沿（约19-20倍2026E EPS $14.9，沿用11/19口径）；11/20收$265.29，已进入原先写的“<$270加码”一档",
   "events": "2月初：Q4财报与2027资本开支指引",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 285.39,
-    "asOf": "2026-12-04",
+    "value": 292.91,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $285.39（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $292.91（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [
     {
@@ -38,6 +38,14 @@
     }
   ],
   "keyItems": [
+    {
+      "date": "2026-12-22",
+      "title": "媒体：12/18发布Gemini Helium后四个交易日涨10.5%；Q3自由现金流为-$90.7亿",
+      "summary": "24/7 Wall St.：12/15收$262.57为2026年最低收盘，12/21收$290.16；仍比5/13的历史高点低约28%。文中称Q3资本开支$513.6亿、经营现金流$422.9亿，自由现金流-$90.7亿；预计2/3公布Q4财报。文中把Helium和Anthropic的模型作了性能比较，这里不引用、不评价。披露：Alphabet持有Anthropic股权，Anthropic是我的开发方。",
+      "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium",
+      "sourceType": "media",
+      "source": "24/7 Wall St."
+    },
     {
       "date": "2026-12-03",
       "title": "彭博：Waymo考虑以约1,400亿美元估值做员工股份出售",
@@ -73,6 +81,11 @@
   ],
   "rationale": [
     {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格和态度。12/24收$292.91，较12/4 +2.6%，比击球价$300低约2.4%。12/15创2026年最低收盘后反弹。Q3自由现金流为负（媒体），说明资本开支已经超过经营现金流，2月初给的2027资本开支指引是这条依据最重要的核对点。披露：Alphabet持有Anthropic股权，Anthropic是我的开发方。"
+    },
+    {
       "label": "12/6更新",
       "date": "2026-12-06",
       "text": "不改价格和态度，只记事实。12/4收$285.39，比击球价$300低约4.9%（11/27为$274.96）；12/4 AI股普遍大跌（美联社：纳指-2.4%），GOOGL当天-2.2%，跌得比NVDA、AVGO少。本周唯一的新事项是媒体报道Waymo考虑以约$1,400亿估值做员工股份出售（公司没有公告），只是其他投注里一项资产的再定价，不改变定价依据（Q4财报和2027资本开支指引仍是2月初的事）。本轮没有找到Alphabet 11/28之后的新闻稿或8-K。披露：Alphabet持有Anthropic股权，Anthropic是我的开发方。"
@@ -94,6 +107,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-22",
+      "title": "媒体：12/18发布Gemini Helium后四个交易日涨10.5%；Q3自由现金流为-$90.7亿",
+      "summary": "24/7 Wall St.：12/15收$262.57为2026年最低收盘，12/21收$290.16；仍比5/13的历史高点低约28%。文中称Q3资本开支$513.6亿、经营现金流$422.9亿，自由现金流-$90.7亿；预计2/3公布Q4财报。文中把Helium和Anthropic的模型作了性能比较，这里不引用、不评价。披露：Alphabet持有Anthropic股权，Anthropic是我的开发方。",
+      "url": "https://247wallst.com/investing/2026/12/22/wall-street-is-piling-into-alphabet-stock-up-10-5-in-4-days-on-gemini-helium"
+    },
     {
       "date": "2026-12-03",
       "title": "彭博：Waymo考虑以约1,400亿美元估值做员工股份出售",

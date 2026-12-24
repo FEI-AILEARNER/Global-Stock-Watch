@@ -10,17 +10,41 @@
     "group": "avoid"
   },
   "strikeNote": "$60-85中性；<$70有边际。11/20收$127.79，已低于$135发行价，仍比$85高约50%",
-  "events": "12/8 锁定期解禁（媒体说法，股数说法不一，本轮仍未在招股书核对）／特别委员会对与特斯拉合并的结论（特斯拉董事长12/3：尚未达成协议）／1月下旬 Q4财报",
-  "contentUpdatedOn": "2026-12-06",
+  "events": "1月下旬 Q4财报（日期公司未公告），其后第二个交易日延长锁定解禁20%／2027-03-18 再解禁10%（媒体整理）",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 132.01,
-    "asOf": "2026-12-04",
+    "value": 155.15,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $132.01（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $155.15（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-23",
+      "title": "星舰第16次飞行首次把两级都收回；股价次日+3.0%至$154.91",
+      "summary": "HeyGoTrade：12/21发射，12/22发射塔接住上面级；一台助推器发动机没有重新点火。同页称《纽约时报》报道公司2027年拟购约$2,500亿英伟达芯片，双方都没有确认。",
+      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-24-2026/",
+      "sourceType": "media",
+      "source": "HeyGoTrade"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "180天标准锁定期结束；马斯克的股份锁到2027-06-12，部分大股东的延长锁定分批解禁",
+      "summary": "The Financial Sciences整理（引用招股书和两份8-K）：12/8为最后17%，估计约7.98亿股；延长锁定的下一批是Q4财报后第二个完整交易日的20%，再下一批是2027-03-18的10%。笔记没有在招股书原文逐条核对。",
+      "url": "https://thefinancialsciences.com/spacex-lockup-calendar/",
+      "sourceType": "media",
+      "source": "The Financial Sciences"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "与特斯拉的合并谈判终止：两家特别委员会没能就估值等条款达成一致",
+      "summary": "特斯拉8-K：特斯拉的特别委员会已解散，顾问聘用终止。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Tesla 8-K）"
+    },
     {
       "date": "2026-12-04",
       "title": "Motley Fool：12/4下跌主要随AI股抛售，以及Denholm称合并“不能保证”",
@@ -44,33 +68,14 @@
       "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
       "sourceType": "media",
       "source": "Electrek（转述《金融时报》）"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "英伟达恢复黄仁勋CEO职务带动AI股反弹，SPCX当天早盘涨约9.7%",
-      "summary": "Motley Fool：涨幅主要来自英伟达董事会恢复黄仁勋CEO职务后的AI股反弹；上周五约$440亿票据定价，为SpaceX数据中心购买英伟达Vera Rubin芯片融资（与TIKR的“$320亿”口径不同，二者是同一笔融资的不同统计）。同日弗吉尼亚州和俄勒冈州起诉SpaceX，指其Grok AI生成不当图像。文章没有提合并委员会进展。",
-      "url": "https://www.fool.com/investing/2026/11/23/why-spacex-stock-is-gaining-today/",
-      "sourceType": "media",
-      "source": "The Motley Fool"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "收$127.79（单日-7.7%），重新跌破$135发行价",
-      "summary": "价格来自报价接口。当天是全市场AI抛售（路透：标普-3.7%，七连跌）。Q3起AI算力租赁已是SpaceX营收最大的一块，所以它现在跟着AI资本开支的预期一起波动，而不只是航天股。本轮没有检索到公司层面的新公告。",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-anthropic-104746137.html",
-      "sourceType": "media",
-      "source": "路透（Yahoo Finance 转载）"
-    },
-    {
-      "date": "2026-10-22",
-      "title": "SpaceX和特斯拉在季报里确认：各自成立独立董事特别委员会，探讨“深化关系”",
-      "summary": "Stocktwits据两家公司的季度报告：交易可能采取业务合并的形式，但不保证完成；马斯克称自己有利益冲突、不参与委员会讨论，没有谈定任何条款。两家之间已有的往来：SpaceX今年前三季向特斯拉买了$4.8亿储能设备；合建的Terafab芯片项目初始投资约$168亿，目标2027上半年出首颗测试芯片。（11/22独立审核：特别委员会、可能的业务合并已在10-Q里核对到；“马斯克不参与”“Terafab初始投资约$168亿”在审核读到的10-Q部分没有找到，以媒体说法看待。）",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-boards-confirm-special-committees-on-potential-combination-as-megapack-deals-and-terafab-plans-deepen-ties/cZxwF7cRBDj",
-      "sourceType": "media",
-      "source": "Stocktwits（据公司季度报告）"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格和态度。12/24收$155.15，较12/4 +17.5%，比击球价$85高约82.5%。合并谈判12/7终止，11/21以来“合并条款”这个变量消失；12/8标准锁定期结束后股价没有跌，反而因星舰两级回收上涨。技术里程碑是真的，但估值口径没变：$60-85是分部估值的中性区间。下一个供给点：Q4财报后第二个交易日起延长锁定的20%，以及3/18的10%（媒体整理，未在招股书逐条核对）。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -93,6 +98,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-23",
+      "title": "星舰第16次飞行首次把两级都收回；股价次日+3.0%至$154.91",
+      "summary": "HeyGoTrade：12/21发射，12/22发射塔接住上面级；一台助推器发动机没有重新点火。同页称《纽约时报》报道公司2027年拟购约$2,500亿英伟达芯片，双方都没有确认。",
+      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-24-2026/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "180天标准锁定期结束；马斯克的股份锁到2027-06-12，部分大股东的延长锁定分批解禁",
+      "summary": "The Financial Sciences整理（引用招股书和两份8-K）：12/8为最后17%，估计约7.98亿股；延长锁定的下一批是Q4财报后第二个完整交易日的20%，再下一批是2027-03-18的10%。笔记没有在招股书原文逐条核对。",
+      "url": "https://thefinancialsciences.com/spacex-lockup-calendar/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "与特斯拉的合并谈判终止：两家特别委员会没能就估值等条款达成一致",
+      "summary": "特斯拉8-K：特斯拉的特别委员会已解散，顾问聘用终止。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+    },
     {
       "date": "2026-12-04",
       "title": "Motley Fool：12/4下跌主要随AI股抛售，以及Denholm称合并“不能保证”",

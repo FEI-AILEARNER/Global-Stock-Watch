@@ -3,7 +3,7 @@
   "xbrl": {
     "cik": 1065059
   },
-  "checkedOn": "2026-11-22",
+  "checkedOn": "2026-12-24",
   "currency": "USD",
   "periods": {
     "fy": {
@@ -674,10 +674,20 @@
       "checkedOn": "2026-11-22",
       "title": "Centrus 2025 年第三季度 10-Q",
       "filed": "2025-11-06"
+    },
+    {
+      "id": "leu-pr-investor-day",
+      "origin": "document",
+      "form": "新闻稿",
+      "period": "2026-12-07 投资者日",
+      "url": "https://www.prnewswire.com/news-releases/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule-302958747.html",
+      "checkedOn": "2026-12-24",
+      "title": "Centrus 投资者日新闻稿",
+      "filed": "2026-12-07"
     }
   ],
   "gaps": [
-    "2026 全年营收指引的原文（定价依据里的 $4.75亿 中值来自 11/21 更新，本轮没有重新打开）"
+    "扩产资金的具体来源（新闻稿没有写）"
   ],
   "segments": {
     "period": "2026 Q3",
@@ -761,8 +771,8 @@
       "metric": "Piketon 长期租约",
       "condition": "2026 年 12 月 31 日前签下长期续租；没有续租，击球价的前提（“事实先行”）不成立。",
       "basis": "11/21 定价依据：“须先看到 Piketon 长期租约和 HALEU 资金来源”",
-      "latest": "10-Q：租约到 2027-10-01，续租未签",
-      "src": "leu-10q-q3-2026"
+      "latest": "12/7 投资者日新闻稿没有给出续租条款；10-Q：租约到 2027-10-01",
+      "src": "leu-pr-investor-day"
     },
     {
       "metric": "HALEU 扩产的资金",
@@ -773,9 +783,10 @@
     },
     {
       "metric": "市销率（击球价口径）",
-      "condition": "击球价 $85 对应约 3.7 倍 2026 营收指引中值 $4.75亿；营收指引下调会让同一价格的倍数变高。",
+      "condition": "击球价 $85 对应约 3.3 倍 2026 营收指引中值 $5.25亿（12/7 上调前约 3.7 倍、$4.75亿）；营收指引下调会让同一价格的倍数变高。",
       "basis": "11/21 定价依据的口径",
-      "latest": "近四季营收见上方财务快照"
+      "latest": "12/7 指引上调到 $5.0亿 至 $5.5亿",
+      "src": "leu-pr-investor-day"
     }
   ],
   "governance": [
@@ -783,6 +794,15 @@
       "label": "持股",
       "text": "CEO Amir Vexler 持 4,392 股 A 类；全体董事和高管合计 14.2 万股（不到 1%）。D. E. Shaw 5.1%、BlackRock 5.0%、Global X 5.0%。B 类股由 TAES 和 BWXT Investment Company 持有（委托书脚注）。管理层持股很少。",
       "src": "leu-def14a-2026"
+    }
+  ],
+  "guidance": [
+    {
+      "period": "2026 全年",
+      "text": "营收 $5.0亿 至 $5.5亿（中值 $5.25亿）；资本投入 $5.0亿 至 $6.5亿。",
+      "direction": "raised",
+      "vsText": "原营收 $4.5亿 至 $5.0亿；原资本投入 $3.5亿 至 $5.0亿。",
+      "src": "leu-pr-investor-day"
     }
   ]
 }

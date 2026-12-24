@@ -9,15 +9,15 @@
     "label": "价格到位·事实未到",
     "group": "avoid"
   },
-  "strikeNote": "≤$85（约3.7倍2026营收指引中值的市销率）小仓位；且须先看到Piketon长期租约和HALEU资金来源",
-  "events": "12/7 投资者日（Piketon，美东9点直播）／12/31前：DOE是否签Piketon长期租约／2月 Q4财报／FY2027预算",
-  "contentUpdatedOn": "2026-12-06",
+  "strikeNote": "≤$85（约3.3倍2026营收指引中值$5.25亿的市销率）小仓位；且须先看到Piketon长期租约和HALEU资金来源",
+  "events": "12/31前：DOE是否签Piketon长期租约／2月 Q4财报／FY2027预算",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 83.5,
-    "asOf": "2026-12-04",
+    "value": 79.67,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $83.50（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $79.67（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [
     {
@@ -30,6 +30,14 @@
     }
   ],
   "keyItems": [
+    {
+      "date": "2026-12-07",
+      "title": "投资者日：2026营收指引上调到$5.0-5.5亿，资本投入上调到$5.0-6.5亿；2033年前部署96个级联",
+      "summary": "公司新闻稿：营收指引原为$4.5-5.0亿，资本投入原为$3.5-5.0亿；称96个级联比此前的概念估计提前13年。新闻稿没有给出Piketon续租条款，只在风险提示里提到租约；也没有写扩产资金的具体来源。",
+      "url": "https://www.prnewswire.com/news-releases/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule-302958747.html",
+      "sourceType": "official",
+      "source": "Centrus 新闻稿"
+    },
     {
       "date": "2026-11-24",
       "title": "Centrus 宣布12月7日在 Piketon 举办投资者日",
@@ -73,6 +81,11 @@
   ],
   "rationale": [
     {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$85、退出价$300维持，“价格到位·事实未到”不变。**12/24收$79.67，较12/4 -4.6%，比击球价$85低约6.3%。12/7投资者日把2026营收指引从$4.5-5.0亿上调到$5.0-5.5亿，按新中值$5.25亿，$85约3.3倍市销率（原约3.7倍）；同时资本投入上调到$5.0-6.5亿。**两个前提仍没落地：**新闻稿没有Piketon续租条款，也没有写扩产资金从哪里来。离12/31只剩一周。租约签下来之前不动手；指引上调不能代替这两件事。"
+    },
+    {
       "label": "11/29确认",
       "date": "2026-11-29",
       "text": "Fei 11/29授权按Agent 4的判断处理11/21留下的待确认事项。**击球价$85维持**：这是对原口径（3-4倍2026营收指引市销率）的算术更正，不是新判断；“价格到位·事实未到”的态度不变——12/31前Piketon长期租约、12/7投资者日是下一个要看的事实。退出价$300维持，等租约和资金明朗后重估。"
@@ -99,6 +112,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-07",
+      "title": "投资者日：2026营收指引上调到$5.0-5.5亿，资本投入上调到$5.0-6.5亿；2033年前部署96个级联",
+      "summary": "公司新闻稿：营收指引原为$4.5-5.0亿，资本投入原为$3.5-5.0亿；称96个级联比此前的概念估计提前13年。新闻稿没有给出Piketon续租条款，只在风险提示里提到租约；也没有写扩产资金的具体来源。",
+      "url": "https://www.prnewswire.com/news-releases/centrus-accelerates-uranium-enrichment-buildout-targets-deployment-of-cascades-13-years-ahead-of-schedule-302958747.html"
+    },
     {
       "date": "2026-11-24",
       "title": "Centrus 宣布12月7日在 Piketon 举办投资者日",

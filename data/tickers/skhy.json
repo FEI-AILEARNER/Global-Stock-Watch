@@ -11,16 +11,24 @@
   },
   "strikeNote": "$85-95（周期回撤后）；11/20收$103.57，比$90高约15%",
   "events": "1月下旬 Q4财报／HBM4占比／长约能否守价",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 132.32,
-    "asOf": "2026-12-04",
+    "value": 124.43,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $132.32（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $124.43（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-21",
+      "title": "媒体：DRAM和HBM供应已订到2029年；CEO称现货回落时合约价仍稳",
+      "summary": "Yahoo Finance转载GuruFocus：12/21首尔收₩1,247,000。CEO关于合约价的说法来自VLSI周报；同一周报称16Gb DRAM现货价较11月底-12.5%。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-1-192556886.html",
+      "sourceType": "media",
+      "source": "Yahoo Finance（GuruFocus）"
+    },
     {
       "date": "2026-10-28",
       "title": "Q3财报：营收首次超过₩100万亿，营业利润率80%",
@@ -64,6 +72,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-21",
+      "title": "媒体：DRAM和HBM供应已订到2029年；CEO称现货回落时合约价仍稳",
+      "summary": "Yahoo Finance转载GuruFocus：12/21首尔收₩1,247,000。CEO关于合约价的说法来自VLSI周报；同一周报称16Gb DRAM现货价较11月底-12.5%。",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-1-192556886.html"
+    },
     {
       "date": "2026-11-18",
       "title": "Q3营收+328%，过半2027-28产能锁定长约",

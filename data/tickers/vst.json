@@ -10,14 +10,14 @@
     "group": "in-zone"
   },
   "strikeNote": "$150≈9.0倍2027E EV/EBITDA（净债务按9/30 XBRL $184亿加10/30收购现金$22亿和承接债务$17亿粗算约$223亿，公司未给备考数）；11/20收$115.25约7.6倍。德州立法会期给出数据中心政策前，以首批为限",
-  "events": "西德州数据中心合资第一期（2027年四季度投运目标）／12/10 ERCOT大负荷并网审计报告（律所整理，本轮未找到原文）、12/17 德州公用事业委员会开会／1/12 立法会期开始、1/19 新州长就职／2月 Q4财报",
-  "contentUpdatedOn": "2026-12-06",
+  "events": "1月 德州公用事业委员会恢复分批审批大负荷／1/12 立法会期开始、1/19 新州长就职（主张暂停数据中心建设）／2月 Q4财报（亚马逊协议是否进指引）／西德州合资第一期（2027年四季度投运目标）",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 129.05,
-    "asOf": "2026-12-04",
+    "value": 148.74,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $129.05（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $148.74（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [
     {
@@ -59,6 +59,38 @@
   ],
   "keyItems": [
     {
+      "date": "2026-12-22",
+      "title": "PJM 2029/30容量拍卖中标约12,529 MW，清算价$337.83/MW-day",
+      "summary": "公司8-K：各地区价格相同。按中标量×价格×365天约$15.4亿/年（笔记自己算，公司没有给收入数字）。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Vistra 8-K）"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "与亚马逊签20年协议：Beaver Valley核电站1,872 MW全部供给亚马逊，2027年起、2029年初满量",
+      "summary": "公司8-K：另与亚马逊、X-energy共同评估在同一厂址建960 MW小型堆，Vistra只需很少投入。没有披露价格。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Vistra 8-K）"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "德州公用事业委员会听取ERCOT大负荷审计：344个项目约180 GW合格、18个约11.2 GW被取消资格；候任州长主张暂停数据中心建设",
+      "summary": "媒体报道12/17会议：1月的会议恢复分批审批；候任州长Hinojosa承诺在全面监管出台前暂停数据中心建设，议员已提出数十项法案，立法会期1/12开始。审计数字见ERCOT 12/10报告原文。",
+      "url": "https://hyperlocalloop.com/ercot-unveils-data-center-audit-findings-as-texas-regulators-convene/",
+      "sourceType": "media",
+      "source": "Hyperlocal Loop"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "德州公用事业委员会批准亚马逊从Comanche Peak核电站直接取电，最多1,200 MW",
+      "summary": "NucNet：通过电表后接线供给电站旁的AWS数据中心，其余容量继续供ERCOT电网。",
+      "url": "https://www.nucnet.org/news/texas-commission-approves-amazon-power-deal-with-vistra-s-comanche-peak-nuclear-power-station-12-2-2026",
+      "sourceType": "media",
+      "source": "NucNet"
+    },
+    {
       "date": "2026-12-02",
       "title": "与Diamondback、Helix合资为西德州AI数据中心供电，与一家前沿AI实验室签15年购电协议",
       "summary": "公司新闻稿：第一期486 MW，以模块化燃气发电加储能为主，先孤岛运行，以后可能并网最多800 MW（最早2029年）；Vistra与一家未具名的“前沿AI实验室”签了15年购电协议（第一期最终协议已签）。合作方预计第一期投资约23亿美元，目标2027年四季度商业运行、2028年二季度前爬坡完成；时间取决于ERCOT的Batch Zero研究流程等条件。没有披露持股比例。",
@@ -73,33 +105,14 @@
       "url": "https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf",
       "sourceType": "official",
       "source": "ERCOT"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "媒体（AI辅助写作）对电话会的转述：ERCOT负荷增速预期下调",
-      "summary": "Earnings Whispers（Finviz刊载，文章自称AI辅助写作，不是电话会文字稿）称：管理层把ERCOT负荷增速预期从“至少5-6%”降到4-6%，近期接入变慢，2028年ERCOT头寸对冲较少；Helix的资本投放推到2027年；州长换届、暂停数据中心的讨论、ERCOT审计和许可暂停被列为新的不确定性。以上都是文章的转述，公司新闻稿和8-K里没有，没有找到公司公布的文字稿。",
-      "url": "https://finviz.com/news/418966/vistra-beats-on-a-record-ebitda-quarter-and-sets-2027-guidance-but-texas-policy-risk-now-drives-the-stock",
-      "sourceType": "media",
-      "source": "Earnings Whispers（Finviz 刊载）"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Q3财报：调整后EBITDA $23.78亿(+50%)，首次给2027指引$77-85亿",
-      "summary": "2026指引收窄到$71-75亿，调整后自由现金流$43-47亿；2027年调整后自由现金流指引$43-51亿。Cogentrix（约5,500MW燃气）10月交割。董事会新增$15亿回购授权，剩余约$25亿，计划2028年底前用完；11/2股本约3.39亿股。对冲比例：2026年约100%、2027年约98%、2028年约78%。新签德州Odessa燃气电厂20年207MW购电协议。",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000169281926000023/vistra-20260930xearningsre.htm",
-      "sourceType": "official",
-      "source": "SEC 文件（8-K 附件）：Q3 财报新闻稿"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "德州州长选举后一周跌16%、创52周新低",
-      "summary": "TIKR报道：Gina Hinojosa击败现任州长Abbott，竞选承诺包括叫停新建数据中心。Vistra 43,641MW装机里有19,858MW在德州（约45%）；富国银行估计全美规划中的数据中心容量27%在德州。文中没有给出暂停令的范围和时间，属于政策预期而不是已出台的规定。",
-      "url": "https://www.tikr.com/blog/vistra-sinks-16-in-a-week-to-a-new-52-week-low-is-the-texas-selloff-overdone",
-      "sourceType": "media",
-      "source": "TIKR"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$150、退出价$280维持，态度不变（现价仅低于击球价0.8%）。**12/24收$148.74，较12/4 +15.3%，比击球价$150低约0.8%。两件事方向相反。**好的一面：**12/21与亚马逊签20年协议，Beaver Valley 1,872 MW从2027年起供给、2029年初满量；Comanche Peak最多1,200 MW直供AWS获监管批准。“约4 GW核电未签约”这个兑现风险明显缩小。**坏的一面：**候任州长主张在全面监管出台前暂停数据中心建设（媒体），而11/21的关键条件写的就是“德州出台实质性暂停措施，判断的前提不成立”。**为什么不上调：**协议没有披露价格，算不出对2027-2029年EBITDA的贡献；政策答案要等1/12会期和1/19就职之后。仍以首批为限。下一个要看的：2月财报是否把亚马逊协议写进指引。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -132,6 +145,30 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-22",
+      "title": "PJM 2029/30容量拍卖中标约12,529 MW，清算价$337.83/MW-day",
+      "summary": "公司8-K：各地区价格相同。按中标量×价格×365天约$15.4亿/年（笔记自己算，公司没有给收入数字）。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "与亚马逊签20年协议：Beaver Valley核电站1,872 MW全部供给亚马逊，2027年起、2029年初满量",
+      "summary": "公司8-K：另与亚马逊、X-energy共同评估在同一厂址建960 MW小型堆，Vistra只需很少投入。没有披露价格。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "德州公用事业委员会听取ERCOT大负荷审计：344个项目约180 GW合格、18个约11.2 GW被取消资格；候任州长主张暂停数据中心建设",
+      "summary": "媒体报道12/17会议：1月的会议恢复分批审批；候任州长Hinojosa承诺在全面监管出台前暂停数据中心建设，议员已提出数十项法案，立法会期1/12开始。审计数字见ERCOT 12/10报告原文。",
+      "url": "https://hyperlocalloop.com/ercot-unveils-data-center-audit-findings-as-texas-regulators-convene/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "德州公用事业委员会批准亚马逊从Comanche Peak核电站直接取电，最多1,200 MW",
+      "summary": "NucNet：通过电表后接线供给电站旁的AWS数据中心，其余容量继续供ERCOT电网。",
+      "url": "https://www.nucnet.org/news/texas-commission-approves-amazon-power-deal-with-vistra-s-comanche-peak-nuclear-power-station-12-2-2026"
+    },
     {
       "date": "2026-12-02",
       "title": "与Diamondback、Helix合资为西德州AI数据中心供电，与一家前沿AI实验室签15年购电协议",

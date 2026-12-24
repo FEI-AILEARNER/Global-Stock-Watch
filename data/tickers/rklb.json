@@ -6,21 +6,45 @@
   "exitPrice": 110,
   "exitLogic": "option",
   "stance": {
-    "label": "接近击球区·等贮箱鉴定",
+    "label": "观察·等贮箱鉴定",
     "group": "watch"
   },
-  "strikeNote": "$35-40（Neutron前）；$40≈24倍年化Q4指引营收的市销率。11/20收$45.42，高约14%",
-  "events": "★1月 Neutron贮箱水压／低温鉴定；FCC对收购Iridium的裁定；2月 Q4财报",
-  "contentUpdatedOn": "2026-12-06",
+  "strikeNote": "$35-40（Neutron前）；$40≈24倍年化Q4指引营收的市销率，是收购Iridium之前的口径，2月财报后重算",
+  "events": "★1月 Neutron贮箱水压／低温鉴定；2月 Q4财报（首次含Iridium的指引、债务和股数）",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 55.93,
-    "asOf": "2026-12-04",
+    "value": 56.44,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $55.93（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $56.44（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-17",
+      "title": "完成收购Iridium：每股$27现金加0.4股RKLB",
+      "summary": "Iridium 8-K：12/17两步合并完成，Iridium申请从纳斯达克停牌并退市。媒体称原有信贷协议下$17.75亿定期贷款继续存续。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm",
+      "sourceType": "official",
+      "source": "SEC 文件（Iridium 8-K）"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "FCC批准收购Iridium，全部监管批准到位",
+      "summary": "公司新闻稿：预计12/17前后交割，铱星星座将并入公司的太空服务业务。",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications",
+      "sourceType": "official",
+      "source": "Rocket Lab 新闻稿"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "获Viasat $5.91亿合同，为Equatys建160个卫星平台，选择权约$10亿",
+      "summary": "公司新闻稿：基于Flatellite平台，另提供地面软件；Viasat负责载荷和总装。选择权可能不行使。",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html",
+      "sourceType": "official",
+      "source": "Rocket Lab 新闻稿"
+    },
     {
       "date": "2026-11-24",
       "title": "CEO、CFO访谈：Iridium交割后用利润快速还债，2027年营收预计约$20亿",
@@ -44,17 +68,14 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000073/rklb-11092026ex991.htm",
       "sourceType": "official",
       "source": "SEC 文件（8-K 附件）：Q3 财报新闻稿"
-    },
-    {
-      "date": "2026-09-15",
-      "title": "FCC就Rocket Lab收购Iridium的牌照转让征求意见，答辩期11/9结束",
-      "summary": "FCC公告DA 26-985（GN Docket 26-257）：意见10/15、答复10/30、再答复11/9截止。公告只定了答辩日程，没有写裁定期限。截至11/28本轮没有找到FCC的裁定。",
-      "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.txt",
-      "sourceType": "official",
-      "source": "FCC 公告 DA 26-985"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$40、退出价$110维持；态度从“接近击球区·等贮箱鉴定”改为“观察·等贮箱鉴定”。**12/24收$56.44，较12/4 +0.9%，比击球价$40高约41.1%。12/17完成收购Iridium，比预计的2027年中早。这改变了公司的样子：多了稳定的订阅收入，也多了债务（媒体称$17.75亿定期贷款存续）和股本；按Iridium 10/13的1.062亿股×0.4，约增发4,250万股（笔记自己算，未计股权激励）。另获Viasat $5.91亿合同。原口径“24倍年化Q4指引营收”是并表前的，**合并后的营收、债务和股数要等2月财报才有，届时重算击球价**，本轮不用拼出来的数字改价。1月贮箱鉴定仍是最大的二元事件。"
+    },
     {
       "label": "11/21更新",
       "date": "2026-11-21",
@@ -72,6 +93,24 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-17",
+      "title": "完成收购Iridium：每股$27现金加0.4股RKLB",
+      "summary": "Iridium 8-K：12/17两步合并完成，Iridium申请从纳斯达克停牌并退市。媒体称原有信贷协议下$17.75亿定期贷款继续存续。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "FCC批准收购Iridium，全部监管批准到位",
+      "summary": "公司新闻稿：预计12/17前后交割，铱星星座将并入公司的太空服务业务。",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/fcc-approves-rocket-labs-acquisition-iridium-communications"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "获Viasat $5.91亿合同，为Equatys建160个卫星平台，选择权约$10亿",
+      "summary": "公司新闻稿：基于Flatellite平台，另提供地面软件；Viasat负责载荷和总装。选择权可能不行使。",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html"
+    },
     {
       "date": "2026-11-26",
       "title": "Electron感恩节当天发射Synspective雷达卫星，全年第22次、创年度纪录",

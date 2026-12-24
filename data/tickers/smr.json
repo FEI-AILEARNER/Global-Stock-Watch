@@ -10,14 +10,14 @@
     "group": "avoid"
   },
   "strikeNote": "≤$4.5（约等于每股现金及投资$4.33），且须先有事实催化（TVA购电协议或设备订单签约、集体诉讼有结论）",
-  "events": "ENTRA1–TVA购电协议是否签署／集体诉讼驳回动议的裁定",
-  "contentUpdatedOn": "2026-12-06",
+  "events": "ENTRA1–TVA购电协议是否签署／集体诉讼驳回动议的裁定／2月 Q4财报的每股现金",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 3.56,
-    "asOf": "2026-12-04",
+    "value": 3.03,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $3.56（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $3.03（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [
     {
@@ -30,6 +30,22 @@
     }
   ],
   "keyItems": [
+    {
+      "date": "2026-12-11",
+      "title": "媒体：TVA–ENTRA1项目仍在合同前阶段，没有约束性购电协议",
+      "summary": "Neutron Bytes：没有确定的反应堆订单，也没有针对该项目的核管会建造申请；ENTRA1最多$250亿的融资存在疑问；TVA在Clinch River拿到的建造许可用的是GE日立的BWRX-300。",
+      "url": "https://neutronbytes.com/2026/12/11/nuscales-smr-project-in-romania-hits-a-roadblock/",
+      "sourceType": "media",
+      "source": "Neutron Bytes"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "罗马尼亚项目告吹：Nuclearelectrica另找美国合作方，NuScale说条款会让自己承担过多风险",
+      "summary": "POWER杂志：12/9 Nuclearelectrica以两项商业条件未满足为由终止和NuScale的合作（6台、462 MW）；NuScale 12/10回应称已履行全部合同义务，把僵局归因于厂址条件和对方提出的条款，仍愿在商业可行的条件下推进。Q3营收$28.1万，去年同期$820万。",
+      "url": "https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/",
+      "sourceType": "media",
+      "source": "POWER Magazine"
+    },
     {
       "date": "2026-12-04",
       "title": "与密苏里科技大学合作开展核能研究和人才培训",
@@ -65,6 +81,11 @@
   ],
   "rationale": [
     {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "**击球价$4.5、退出价$25维持，“事实未到”不变，但事实在变坏。**12/24收$3.03，较12/4 -14.9%，比击球价$4.5低约32.7%。12/9罗马尼亚项目终止合作，这个项目今年2月还通过了有条件的最终投资决定（POWER杂志）；TVA–ENTRA1仍没有约束性协议（媒体）。现价约为每股现金及投资$4.34的70%，折价扩大是有原因的：没有订单的公司，现金只会减少。**击球价锚定的是现金，不是订单，所以不变**；下一次财报的每股现金若下降，锚跟着下移。"
+    },
+    {
       "label": "12/6更新",
       "date": "2026-12-06",
       "text": "不改价格和态度，只记事实。12/4收$3.56（单日-9.0%），仍低于击球价$4.5约21%。ENTRA1–TVA购电协议和集体诉讼都没有新进展（公司新闻稿列表11/20之后只有一条高校合作）。媒体报道卖方把目标价从$12降到$4，理由是稀释、部署推迟、没有约束性订单——这些都是“事实未到”里已经写过的风险，卖方观点不作为依据。态度不变。"
@@ -91,6 +112,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-11",
+      "title": "媒体：TVA–ENTRA1项目仍在合同前阶段，没有约束性购电协议",
+      "summary": "Neutron Bytes：没有确定的反应堆订单，也没有针对该项目的核管会建造申请；ENTRA1最多$250亿的融资存在疑问；TVA在Clinch River拿到的建造许可用的是GE日立的BWRX-300。",
+      "url": "https://neutronbytes.com/2026/12/11/nuscales-smr-project-in-romania-hits-a-roadblock/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "罗马尼亚项目告吹：Nuclearelectrica另找美国合作方，NuScale说条款会让自己承担过多风险",
+      "summary": "POWER杂志：12/9 Nuclearelectrica以两项商业条件未满足为由终止和NuScale的合作（6台、462 MW）；NuScale 12/10回应称已履行全部合同义务，把僵局归因于厂址条件和对方提出的条款，仍愿在商业可行的条件下推进。Q3营收$28.1万，去年同期$820万。",
+      "url": "https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/"
+    },
     {
       "date": "2026-12-04",
       "title": "与密苏里科技大学合作开展核能研究和人才培训",

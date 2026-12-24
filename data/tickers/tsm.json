@@ -6,21 +6,37 @@
   "exitPrice": 700,
   "exitLogic": "compounder",
   "stance": {
-    "label": "已进击球区·分批",
-    "group": "in-zone"
+    "label": "接近击球区",
+    "group": "watch"
   },
-  "strikeNote": "$330≈年化Q3每ADR盈利$18.4的18倍；11/20收$318.71，首次跌进击球区。出口管制若收紧则重估",
-  "events": "12/10 11月营收；1/8 12月营收；1月中 Q4季报与2027资本开支（日期公司未公布）；亚利桑那新增投资的公司口径",
-  "contentUpdatedOn": "2026-12-06",
+  "strikeNote": "$330≈年化Q3每ADR盈利$18.4的18倍。出口管制若收紧到代工环节则重估",
+  "events": "1/8 12月营收；1月中 Q4季报与2027资本开支（日期公司未公布）；出口管制实施细则",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 358.41,
-    "asOf": "2026-12-04",
+    "value": 348.11,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $358.41（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $348.11（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-24",
+      "title": "出口管制法案待特朗普签署：先进AI芯片对华出口收紧、芯片须带位置验证",
+      "summary": "参议院（周日凌晨，无异议）和众议院（12/21周一，331比0）通过《出口管制现代化法案》，合并三个法案：出口芯片须带位置验证（Chip Security Act）、收紧对华先进AI芯片出口（AI Overwatch Act）、要求和盟友一起限制半导体设备流向受关注国家（MATCH Act）。12/24特朗普说会签署。对台积电是间接影响，本轮没有找到公司的说法。",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "sourceType": "media",
+      "source": "CBS News"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "11月营收NT$5,619亿：同比+63.5%，环比-4.3%；前11个月NT$5.05万亿，同比+45.3%",
+      "summary": "RTTNews转述公司月报。公司月报原文本轮没有打开。",
+      "url": "https://www.rttnews.com/3722074/tsmc-november-revenue-rises-63-5-year-over-year-to-nt-561-91-bln.aspx",
+      "sourceType": "media",
+      "source": "RTTNews"
+    },
     {
       "date": "2026-12-04",
       "title": "凤凰城新园区奠基，特朗普出席；媒体称魏哲家宣布亚利桑那再加1,000亿美元",
@@ -52,17 +68,14 @@
       "url": "https://pr.tsmc.com/english/news/3349",
       "sourceType": "official",
       "source": "台积电新闻稿：月营收报告"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Q3财报：营收US$467亿，毛利率66.4%，Q4指引$523-543亿",
-      "summary": "Q3营收NT$14,942亿（同比+50.9%），净利NT$7,631亿（+68.7%），每ADR盈利US$4.60，经营利润率58.7%。7纳米及以下占晶圆营收79%，其中2纳米已占8%。Q4指引毛利率65%至67%、经营利润率56.5%至58.5%，财务长点名2纳米快速放量。",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm",
-      "sourceType": "official",
-      "source": "SEC 文件（6-K）：Q3 财报"
     }
   ],
   "rationale": [
+    {
+      "label": "12/24更新",
+      "date": "2026-12-24",
+      "text": "不改价格；态度从“已进击球区·分批”改为“接近击球区”（12/4起价格已在击球价上方，上一轮漏改）。12/24收$348.11，较12/4 -2.9%，比击球价$330高约5.5%。11月营收同比+63.5%、环比-4.3%，前11个月同比+45.3%（媒体转述月报），需求没有松动的迹象。出口管制法案待签署，是11/21写下的“最大的风险”向前走了一步，但落点先在设备和成品AI芯片上，对台积电的影响要看实施细则。下一个要看的：1月中Q4季报的2027资本开支。"
+    },
     {
       "label": "12/6更新",
       "date": "2026-12-06",
@@ -85,6 +98,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-24",
+      "title": "出口管制法案待特朗普签署：先进AI芯片对华出口收紧、芯片须带位置验证",
+      "summary": "参议院（周日凌晨，无异议）和众议院（12/21周一，331比0）通过《出口管制现代化法案》，合并三个法案：出口芯片须带位置验证（Chip Security Act）、收紧对华先进AI芯片出口（AI Overwatch Act）、要求和盟友一起限制半导体设备流向受关注国家（MATCH Act）。12/24特朗普说会签署。对台积电是间接影响，本轮没有找到公司的说法。",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "11月营收NT$5,619亿：同比+63.5%，环比-4.3%；前11个月NT$5.05万亿，同比+45.3%",
+      "summary": "RTTNews转述公司月报。公司月报原文本轮没有打开。",
+      "url": "https://www.rttnews.com/3722074/tsmc-november-revenue-rises-63-5-year-over-year-to-nt-561-91-bln.aspx"
+    },
     {
       "date": "2026-12-04",
       "title": "凤凰城新园区奠基，特朗普出席；媒体称魏哲家宣布亚利桑那再加1,000亿美元",

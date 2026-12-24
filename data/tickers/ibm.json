@@ -11,16 +11,24 @@
   },
   "strikeNote": "$175（约13-14倍前瞻）；11/20收$224.44，仍高约28%。回到$200以下再重新算",
   "events": "1月下旬 Q4财报与2027指引",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 270.61,
-    "asOf": "2026-12-04",
+    "value": 284.53,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $270.61（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $284.53（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [],
   "keyItems": [
+    {
+      "date": "2026-12-11",
+      "title": "12/10量子投资者日：十年内量子年收入机会$300亿，2030年量子累计签约净额近$50亿",
+      "summary": "媒体转述：五年内在量子研发、制造、合作和收购上投入超过$100亿；下一代Nighthawk r3计划明年达到520量子比特、1万次操作。都是公司目标，不是已签订单。",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-projects-usd-30-billion-quantum-revenue-potential/70665628",
+      "sourceType": "media",
+      "source": "ad-hoc-news"
+    },
     {
       "date": "2026-11-16",
       "title": "与费米实验室、NVIDIA宣布计划共建量子与经典计算协同设计平台",
@@ -64,6 +72,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-11",
+      "title": "12/10量子投资者日：十年内量子年收入机会$300亿，2030年量子累计签约净额近$50亿",
+      "summary": "媒体转述：五年内在量子研发、制造、合作和收购上投入超过$100亿；下一代Nighthawk r3计划明年达到520量子比特、1万次操作。都是公司目标，不是已签订单。",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ibm-stock-projects-usd-30-billion-quantum-revenue-potential/70665628"
+    },
     {
       "date": "2026-07-27",
       "title": "收购HRL Laboratories扩量子版图",

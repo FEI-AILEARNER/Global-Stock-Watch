@@ -11,13 +11,13 @@
   },
   "strikeNote": "$60-70（约8倍FY27E市销率，按约6,530万股）；11/20收$103.32，约12倍",
   "events": "2月初 FQ1财报（指引营收$1.30-1.32亿）",
-  "contentUpdatedOn": "2026-12-06",
+  "contentUpdatedOn": "2026-12-24",
   "lastPrice": {
-    "value": 110.08,
-    "asOf": "2026-12-04",
+    "value": 122.13,
+    "asOf": "2026-12-24",
     "approx": false,
-    "quote": "12/4（周五）收盘价 $110.08（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-06 读取）",
-    "recordedOn": "2026-12-06"
+    "quote": "12/24（周四，圣诞前半日交易）收盘价 $122.13（本站线上报价接口 /api/quotes，来源 Yahoo Finance 图表接口，2026-12-24 读取）",
+    "recordedOn": "2026-12-24"
   },
   "priceChanges": [
     {
@@ -39,6 +39,14 @@
     }
   ],
   "keyItems": [
+    {
+      "date": "2026-12-01",
+      "title": "Evercore会议：FY27 AI营收指引$1亿受限于产能而不是需求；两年资本开支$1.5亿",
+      "summary": "Investing.com会议纪要：FY26 AI营收约$6,000万；目标FY2028具备年营收$10亿以上的产能；近期优先扩产，毛利率改善放在后面。",
+      "url": "https://www.investing.com/news/transcripts/twist-bioscience-at-evercore-healthconx-ai-growth-drives-scaleup-93CH-5058593",
+      "sourceType": "media",
+      "source": "Investing.com"
+    },
     {
       "date": "2026-11-12",
       "title": "电话会：FY27指引里假设AI药物发现营收$1亿（FY26为$5,910万，约+69%）",
@@ -87,6 +95,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-01",
+      "title": "Evercore会议：FY27 AI营收指引$1亿受限于产能而不是需求；两年资本开支$1.5亿",
+      "summary": "Investing.com会议纪要：FY26 AI营收约$6,000万；目标FY2028具备年营收$10亿以上的产能；近期优先扩产，毛利率改善放在后面。",
+      "url": "https://www.investing.com/news/transcripts/twist-bioscience-at-evercore-healthconx-ai-growth-drives-scaleup-93CH-5058593"
+    },
     {
       "date": "2026-11-12",
       "title": "FQ4超预期、EBITDA转正，FY27指引增速放缓",
